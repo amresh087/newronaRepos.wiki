@@ -12,8 +12,11 @@ class Q
          }catch(InterruptedException  e){}
     }//close if
      n=i;
+
      valset=true;
+
      sop("put "+n);
+
      notify();
   }// close put method
 
@@ -24,16 +27,21 @@ class Q
         try
            {
             wait();
+
            }catch(InterruptedException  e){}
 
       }//if
       else
        {
          sop("get "+n);
+
          valset=false;
+
          notify();
        }
+
        return n;
+
    }//close get
 
 
@@ -42,6 +50,83 @@ class Q
 
 
 ============================producer=================================
+
+class producer implements Runnable
+{
+    producer(Q q)
+     {
+        this.q=q;
+
+        Thread t1=new Thread(this);
+
+        t1.start();
+      } 
+
+  public void run()
+  {
+    int i=0;
+
+    while(true)
+    {
+      q.put(++i);
+    }
+
+
+   }//close run
+
+}//close class
+
+
+
+============================consumer=================================
+
+class consumer implements Runnable
+{
+    consumer(Q q)
+     {
+        this.q=q;
+
+        Thread t1=new Thread(this);
+
+        t1.start();
+      } 
+
+  public void run()
+  {
+    int i=0;
+
+    while(true)
+    {
+      q.get();
+    }
+
+
+   }//close run
+
+}//close class
+
+
+
+============================pcdemo=============================
+
+
+class pcDemo
+{
+
+   public static void main(String k[])
+    {
+  
+    Q q= new Q();
+
+   producer p=new producer(q); 
+
+   consumer c=new consumer(q);
+
+    }
+
+
+}
+
 
 
 
