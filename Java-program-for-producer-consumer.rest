@@ -1,4 +1,4 @@
-class
+class Q
 {
   int n;
   boolean valset=false;
@@ -38,4 +38,10 @@ class
 
 
 }//close class
+
+
+
+============================producer=================================
+
+
 
