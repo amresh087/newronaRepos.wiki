@@ -34,8 +34,7 @@ class Q
            }catch(InterruptedException  e){}
 
       }//if
-      else
-       {
+      else{
          sop("get "+n);
 
          valset=false;
