@@ -1,8 +1,11 @@
 class Q
 {
   int n;
+
   boolean valset=false;
+
   synchronized void put(int i)
+
   {
     if(valset)
     {
