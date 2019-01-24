@@ -51,11 +51,12 @@ class Q
 
 
 
-============================producer=================================
+============producer========================
 
 class producer implements Runnable
 {
-    producer(Q q)
+ Q q;   
+ producer(Q q)
      {
         this.q=q;
 
@@ -80,11 +81,13 @@ class producer implements Runnable
 
 
 
-============================consumer=================================
+====================consumer=========================
 
 class consumer implements Runnable
 {
-    consumer(Q q)
+    Q q;
+
+     consumer(Q q)
      {
         this.q=q;
 
