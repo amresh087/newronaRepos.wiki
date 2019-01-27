@@ -1,0 +1,1 @@
+A Docker Image is created by the sequence of commands written in a file called as Dockerfile.
