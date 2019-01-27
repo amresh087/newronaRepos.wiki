@@ -1,0 +1,11 @@
+![](https://github.com/amresh087/imageRepo/blob/master/virtualization.png)
+
+**Hyperversion -->**  This is software which is use create/run virtual machine on host OS
+
+using hyper version you can create multiple virtual machine.
+
+In virtual machine we are allocate fixed memory space in virtual machine
+
+![](https://github.com/amresh087/imageRepo/blob/master/containerization.png)  
+
+Here space or memory is not fixed it will take as per need of application. It is very light weight.
