@@ -33,3 +33,11 @@ The daemon (server) received the commands from the docker client thought CLI or 
 
 **Advantage**  
 
+
+
+
+1. Every Application works in its own container and it does not interfare with other application mean it is fulfill Isolation.
+1. Docker make Devops very easy and faster.
+
+  
+
