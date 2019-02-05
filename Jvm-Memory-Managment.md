@@ -45,7 +45,8 @@
 
 Once the object do'nt get minor garbage collector reside in young generation then move to old generation this is high level flow. In another way you can say long lived object go in old genration.
 
-The    
+The  Garbage collection which happened in old geration is called Major garbage collector(**Major GC**). This is trying to collect all the object from old generation which is not used in any more. 
+   
  
 
 ![](https://github.com/amresh087/imageRepo/blob/master/hole%20jvm%20memory%20management.png)
