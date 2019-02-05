@@ -1,5 +1,7 @@
                                          Jvm Memory Managment
 
+![](https://github.com/amresh087/imageRepo/blob/master/jvm%20memory%201.png)
+
 1. Jvm memory 
 
 1. Heap, GC
@@ -8,6 +10,8 @@
 
 
                                    Componet of java memory management
+
+![](https://github.com/amresh087/imageRepo/blob/master/jvm%20memory%202.png)
 
 **Heap-->**  This is a place where all of object reside.
 
@@ -29,6 +33,19 @@
 
 **Stack-->** The stack is where all are local primitive variable and object reference variable and method parameter store and also store of sequence of the of the application.
 
+
+
+                                      JVM High Level Components
+
+![](https://github.com/amresh087/imageRepo/blob/master/jvm%20memory%203.png)
+
+
+**young Genration --> ** young genration space is a place where all the newly created go in. This is part of the heap all the new object are created in young generation. Once young generation filled up the garbage collector kick up and this type of garbage collector is called minor garbage collector (**Minor GC**)   
+
+
+Once the object do'nt get minor garbage collector reside in young generation then move to old generation this is high level flow. In another way you can say long lived object go in old genration.
+
+The    
  
 
 ![](https://github.com/amresh087/imageRepo/blob/master/hole%20jvm%20memory%20management.png)
