@@ -58,4 +58,11 @@ Now we need to Host Name so go to aws console and click on the instance
 ![](https://github.com/amresh087/imageRepo/blob/master/putty1.png)
 
 
+![](https://github.com/amresh087/imageRepo/blob/master/putty2.png)
 
+
+![](https://github.com/amresh087/imageRepo/blob/master/putty3.png)
+
+![](https://github.com/amresh087/imageRepo/blob/master/putty4.png)
+
+![](https://github.com/amresh087/imageRepo/blob/master/putty5.png)
