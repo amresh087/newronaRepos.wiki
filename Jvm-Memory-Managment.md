@@ -115,7 +115,7 @@ For young gen use n thread and old gen 1 thread because there are less chances f
 
 CMS collector on young generation uses the same algorithm as that of the parallel collector. This garbage collector is suitable for responsive applications where we can’t afford longer pause times
 
-
+**5. G1 Garbage Collector -->** b
 
 
 
