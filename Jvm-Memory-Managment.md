@@ -92,3 +92,10 @@ whose there three step follow there are getting two problem with simple mark and
 So these problem resolved jvm provided different type of Garbage collection. So that can choose them.
 
 
+This is main resign there are two generation type space created which is called young generation and old generation.
+So that these diff type of GC can act upon these young and old generation based on the heap memory uses.
+
+
+Let see diff type of Garbage Collector and how do help these young and old generation to clean up jvm memory space.    
+
+
