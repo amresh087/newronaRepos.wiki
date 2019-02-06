@@ -63,3 +63,21 @@ The  Garbage collection which happened in old generation is called Major garbage
 
 
 ![](https://github.com/amresh087/imageRepo/blob/master/hole%20jvm%20memory%20management.png)
+
+
+
+# Garbage Collection Step
+
+There are three steps 
+
+1. Marking
+1. Normal Deletion
+1. Deletion + compacting
+
+
+
+**Marking -->** As part of marking garbage collector identify what object and which object is not use.
+
+**Normal Deletion -->** As part of normal deletion these object has been identify as unused has remove fro heap memory.
+
+**Deletion + compaction-->**
