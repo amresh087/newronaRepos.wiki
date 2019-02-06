@@ -59,5 +59,7 @@ Once the object do'nt get minor garbage collector reside in young generation the
 The  Garbage collection which happened in old generation is called Major garbage collector(**Major GC**). This is trying to collect all the object from old generation which is not used in any more. 
    
  
+# Where are the Object Store Heap, Stack, Perm Gen Deeply Flow Diagram
+
 
 ![](https://github.com/amresh087/imageRepo/blob/master/hole%20jvm%20memory%20management.png)
