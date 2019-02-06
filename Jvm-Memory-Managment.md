@@ -111,7 +111,10 @@ For young gen use n thread and old gen 1 thread because there are less chances f
 
 **3. Parallel Old GC-->** The concept is same as parallel gc except that it uses multiple threads for both Young Generation and Old Generation garbage collection.
 
-**4. Concurrent Mark Sweep -->** 
+**4. Concurrent Mark Sweep -->**  CMS Collector is also referred as concurrent low pause collector. It does the garbage collection for Old generation. CMS collector tries to minimize the pauses due to garbage collection by doing most of the garbage collection work concurrently with the application threads.
+
+CMS collector on young generation uses the same algorithm as that of the parallel collector. This garbage collector is suitable for responsive applications where we can’t afford longer pause times
+
 
 
 
