@@ -96,6 +96,12 @@ This is main resign there are two generation type space created which is called 
 So that these diff type of GC can act upon these young and old generation based on the heap memory uses.
 
 
-Let see diff type of Garbage Collector and how do help these young and old generation to clean up jvm memory space.    
+Let see diff type of Garbage Collector and how do help these young and old generation to clean up jvm memory space. 
+
+
+
+**1. Serial GC --> **  These serial Gc can be useful when we are mark and delete the object simply in young generation and old generation. These serial GC is useful in the client machine such as simple standalone application with smaller cpu.
+
+For example our laptop. It is good for small application with low memory. Because it is just directly to identify object and delete from heap. So this is not a solution for large application.   
 
 
