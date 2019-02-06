@@ -117,7 +117,18 @@ CMS collector on young generation uses the same algorithm as that of the paralle
 
 **5. G1 Garbage Collector -->** The Garbage First or G1 garbage collector is available from Java 7. The G1 collector is a parallel, concurrent, and incrementally compacting low-pause garbage collector.
 
-Garbage First Collector doesn’t work like other collectors and there is no concept of Young and Old generation space. It divides the heap space into multiple equal-sized heap regions. When a garbage collection is invoked, it first collects the region with lesser live data,
+Garbage First Collector doesn’t work like other collectors and there is no concept of Young and Old generation space. It divides the heap space into multiple equal-sized heap regions. When a garbage collection is invoked, it first collects the region with lesser live data
+
+
+# Perm Gen vs Meta Space
+
+Meta space is new concept has been introduce in java 8. MataSpace is part of native memory(process level) Os level. These are the process level they do not merge in heap memory. The process size can go large since Meta space goes to the OS. 
+
+Metaspace is same like perm gen but in **Perm gen** we get out of memory error that does not happens with the Metaspace the space of the metaspace is allocated from the OS Memory.
+
+
+Disadvantage--> This result brig down hole server too many classes loading on to the os memory is these is not enough space in OS then take down hole server. But you can control which we can provide the jvm.
+  
 
 
 
