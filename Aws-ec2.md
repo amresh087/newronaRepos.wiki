@@ -25,3 +25,14 @@ Now download two software for connect aws ec2
 1. [puttygen](https://github.com/amresh087/imageRepo/blob/master/puttygen.exe)
 1. [putty-64bit-0.70-installer](https://github.com/amresh087/imageRepo/blob/master/putty-64bit-0.70-installer.msi)
 
+
+
+puttygen is use to convert key to putty readable file. So double click on puttygen.exe 
+
+![](https://github.com/amresh087/imageRepo/blob/master/putty%20gen.png)
+
+choose file then click ok
+
+ 
+
+![](https://github.com/amresh087/imageRepo/blob/master/putty%20gen%201.png)
