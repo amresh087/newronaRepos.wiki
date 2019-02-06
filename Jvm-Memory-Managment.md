@@ -102,6 +102,17 @@ Let see diff type of Garbage Collector and how do help these young and old gener
 
 **1. Serial GC --> **  These serial Gc can be useful when we are mark and delete the object simply in young generation and old generation. These serial GC is useful in the client machine such as simple standalone application with smaller cpu.
 
-For example our laptop. It is good for small application with low memory. Because it is just directly to identify object and delete from heap. So this is not a solution for large application.   
+For example our laptop. It is good for small application with low memory. Because it is just directly to identify object and delete from heap. So this is not a solution for large application. 
+
+
+**2. Parallel GC--> ** Parallel gc are same as serial gc. However they they can response n number of thread for the young generation. The parallel gc is also called Throughput collector. Parallel GC uses single thread for Old Generation garbage collection.
+
+For young gen use n thread and old gen 1 thread because there are less chances for the old gen to get GC that why only one thread in old gen. 
+
+**3. Parallel Old GC-->** The concept is same as parallel gc except that it uses multiple threads for both Young Generation and Old Generation garbage collection.
+
+**4. Concurrent Mark Sweep -->** 
+
+
 
 
