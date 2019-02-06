@@ -21,7 +21,7 @@ Now create ec2 instance and lunch it
 ![](https://github.com/amresh087/imageRepo/blob/master/aws5.png)
 
 
-Now download two software for connect aws ec2
+# Now download two software for connect aws ec2
 1. [puttygen](https://github.com/amresh087/imageRepo/blob/master/puttygen.exe)
 1. [putty-64bit-0.70-installer](https://github.com/amresh087/imageRepo/blob/master/putty-64bit-0.70-installer.msi)
 
@@ -36,3 +36,10 @@ choose file then click ok
  
 
 ![](https://github.com/amresh087/imageRepo/blob/master/putty%20gen%201.png)
+
+Now save private key file which is use for connect aws ec2
+
+
+
+# putty-64bit-0.70-installer is install for connect aws ec2. So double click on putty-64bit-0.70-installer.msi
+
