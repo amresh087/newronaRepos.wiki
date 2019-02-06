@@ -127,7 +127,9 @@ Meta space is new concept has been introduce in java 8. MataSpace is part of nat
 Metaspace is same like perm gen but in **Perm gen** we get out of memory error that does not happens with the Metaspace the space of the metaspace is allocated from the OS Memory.
 
 
-Disadvantage--> This result brig down hole server too many classes loading on to the os memory is these is not enough space in OS then take down hole server. But you can control which we can provide the jvm.
+**Disadvantage-->** This result brig down hole server too many classes loading on to the os memory is these is not enough space in OS then take down hole server. But you can control which we can provide the jvm.
+
+
   
 
 
