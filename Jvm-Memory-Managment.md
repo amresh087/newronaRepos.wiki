@@ -115,7 +115,9 @@ For young gen use n thread and old gen 1 thread because there are less chances f
 
 CMS collector on young generation uses the same algorithm as that of the parallel collector. This garbage collector is suitable for responsive applications where we can’t afford longer pause times
 
-**5. G1 Garbage Collector -->** b
+**5. G1 Garbage Collector -->** The Garbage First or G1 garbage collector is available from Java 7. The G1 collector is a parallel, concurrent, and incrementally compacting low-pause garbage collector.
+
+Garbage First Collector doesn’t work like other collectors and there is no concept of Young and Old generation space. It divides the heap space into multiple equal-sized heap regions. When a garbage collection is invoked, it first collects the region with lesser live data,
 
 
 
