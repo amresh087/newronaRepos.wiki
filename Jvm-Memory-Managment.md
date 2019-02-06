@@ -80,4 +80,15 @@ There are three steps
 
 **Normal Deletion -->** As part of normal deletion these object has been identify as unused has remove fro heap memory.
 
-**Deletion + compaction-->**
+**Deletion + compaction-->**  Once object are remove from heap memory allocation is random. These memory allocation group to gather. So that memory allocation in future will be fast.
+
+
+whose there three step follow there are getting two problem with simple mark and delete option.
+
+**problem 1-->** The first one is that this is not efficient because most of newly creation object will become unused overtime.
+
+**problem 2-->**  Secondly object that are used in multiple garbage collector cycle are more likely to be in use for future cycle. So you not identify these we can directly mark and deletion Strategies  instead of  we have follow someting else. 
+
+So these problem resolved jvm provided different type of Garbage collection. So that can choose them.
+
+
