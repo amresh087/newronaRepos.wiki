@@ -39,12 +39,12 @@
 
 ![](https://github.com/amresh087/imageRepo/blob/master/jvm%20memory%203.png)
 
+**young Genration -->** young genration space is a place where all the newly created go in. This is part of the heap all the new object are created in young generation. Once young generation filled up the garbage collector kick up and this type of garbage collector is called minor garbage collector (**Minor GC**)  
 
-**young Genration --> ** young genration space is a place where all the newly created go in. This is part of the heap all the new object are created in young generation. Once young generation filled up the garbage collector kick up and this type of garbage collector is called minor garbage collector (**Minor GC**)  
+In the young generation there are multiple layer. In this **Eden memory** and two different survivor (**survivor1** and **survivor2**)
 
-In the young generation there are multiple layer. In this Eden memory and two different survivor (survivor1 and survivor2)
 
-The most importance in the eden memory all the new object are inside the eden memory when Eden memory filled up with the object then minor GC kicked up and all the object which is got survived(mean which is in used) they move to **survivor1 space.**
+The most importance in the Eden memory all the new object are inside the eden memory when Eden memory filled up with the object then minor GC kicked up and all the object which is got survived(mean which is in used) they move to **survivor1 space.**
 
 The minor GC also check survivor if that time also object in use then move to another survivor 2 .
 So that make sure survivor space always empty.
