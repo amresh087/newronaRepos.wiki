@@ -43,3 +43,19 @@ Now save private key file which is use for connect aws ec2
 
 # putty-64bit-0.70-installer is install for connect aws ec2. So double click on putty-64bit-0.70-installer.msi
 
+
+After installing this software then open
+
+![](https://github.com/amresh087/imageRepo/blob/master/putty1.png)
+
+Now we need to Host Name so go to aws console and click on the instance
+
+![](https://github.com/amresh087/imageRepo/blob/master/connect1.png)
+
+![](https://github.com/amresh087/imageRepo/blob/master/connect2.png)
+
+
+![](https://github.com/amresh087/imageRepo/blob/master/putty1.png)
+
+
+
