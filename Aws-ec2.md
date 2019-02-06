@@ -71,7 +71,7 @@ Now we need to Host Name so go to aws console and click on the instance
 Now setup is done you can connect aws ec2 from putty open putty and select session then click on open
 ![](https://github.com/amresh087/imageRepo/blob/master/open1.png)
 
-![](https://github.com/amresh087/imageRepo/blob/master/open1.png)
+![](https://github.com/amresh087/imageRepo/blob/master/open2.png)
 
 
 
