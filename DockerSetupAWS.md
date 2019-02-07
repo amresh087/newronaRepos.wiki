@@ -70,18 +70,34 @@ in this command ec2-user is user id
  ## Images
 
 1. docker images
+
                   This gives list of all images.
+
 1. docker pull
+
                   This is use pull image from docker hub repository.
+                  
                   for example 
                               docker pull ubuntu
+
 1. docker rmi
+
+                    This is use for remove images you can check all command docker rmi --help
+
+                    But if you want remove image from docker then use command docker rmi <image id>
+
 
 
  ## Containers
 
 1. docker ps
+
+            In docker ps now show all command so use docker ps --help  If you use docker ps that is give running
+
 1. docker run
+                   
+                     This command is use for run images for example **docker run ubuntu** if image is not in local docker
+
 1. docker start
 1. docker stop
 
