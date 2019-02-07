@@ -48,20 +48,37 @@ in this command ec2-user is user id
 
 1. docker version 
 
-This is command give information docker client and docker engine
+                  This is command give information docker client and docker engine
 
 1. docker -v
+
+                  This is gives us only docker version  you can also use **docker --version**
+
+1. docker info
+
+                  This command will give you little details information about docker  
+
 1. docker --help
+
+                  This is very useful command its can use get information for any other command
+                  for example you can use docker images --help , docker run --help , docker login --help
+
 1. docker login
+                  This command use you can login in your dockerhub.com with what are you user name and password created in                                                       
+                   dockerhub
 
-
- ## images
+ ## Images
 
 1. docker images
+                  This gives list of all images.
 1. docker pull
+                  This is use pull image from docker hub repository.
+                  for example 
+                              docker pull ubuntu
 1. docker rmi
 
- ## containers
+
+ ## Containers
 
 1. docker ps
 1. docker run
