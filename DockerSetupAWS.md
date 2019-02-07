@@ -60,12 +60,12 @@ in this command ec2-user is user id
 
 1. docker --help
 
-                  This is very useful command its can use get information for any other command
-                  for example you can use docker images --help , docker run --help , docker login --help
+                  This is very useful command its can use get information for any other command for example you can use 
+                  docker images --help , docker run --help , docker login --help
 
 1. docker login
-                  This command use you can login in your dockerhub.com with what are you user name and password created in                                                       
-                   dockerhub
+                  This command use you can login in your dockerhub.com with what are you user name and password created in 
+                  dockerhub
 
  ## Images
 
