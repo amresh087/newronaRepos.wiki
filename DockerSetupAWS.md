@@ -18,7 +18,44 @@ After install docker then verified type command
 
 Now first start docker service
 
-**service docker start**
+**sudo service docker start**
+
+
+
+Now you can check all command of docker 
+
+**sudo docker info**
+
+Now if you want **stop docker** service 
+
+**sudo service docker stop**
+
+Now if you want remove docker
+
+**sudo yum remove docker**
+
+## Now you add uses to the docker group so the no need to ever time type sudo command for run docker command
+
+**sudo usermod -a -G docker ec2-user**
+
+in this command ec2-user is user id 
+
+**Note-->>** Remember that after run above command that now work same terminal so you disconnect your putty then again connect now it is working.
+
+# Docker Basic command
+
+1. docker version 
+1. docker -v
+1. docker --help
+1. docker login
+
+
+# Docker command for images
+
+1. docker images
+1. docker pull
+1. docker rmi
+
 
 
 
