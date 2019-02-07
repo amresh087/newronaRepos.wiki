@@ -44,19 +44,32 @@ in this command ec2-user is user id
 
 # Docker Basic command
 
+## Basic
+
 1. docker version 
 1. docker -v
 1. docker --help
 1. docker login
 
 
-# Docker command for images
+ ## images
 
 1. docker images
 1. docker pull
 1. docker rmi
 
+ ## containers
 
+1. docker ps
+1. docker run
+1. docker start
+1. docker stop
+
+## System
+
+1. docker start
+1. docker system df
+1. docker system prune
 
 
 
