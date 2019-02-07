@@ -47,6 +47,9 @@ in this command ec2-user is user id
 ## Basic
 
 1. docker version 
+
+This is command give information docker client and docker engine
+
 1. docker -v
 1. docker --help
 1. docker login
