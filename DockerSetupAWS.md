@@ -48,43 +48,40 @@ in this command ec2-user is user id
 
 1. docker version 
 
-                  This is command give information docker client and docker engine
+      This is command give information docker client and docker engine
 
 1. docker -v
 
-                  This is gives us only docker version  you can also use **docker --version**
+    This is gives us only docker version  you can also use **docker --version**
 
 1. docker info
 
-                  This command will give you little details information about docker  
+    This command will give you little details information about docker  
 
 1. docker --help
 
-                  This is very useful command its can use get information for any other command for example you can use 
-                  docker images --help , docker run --help , docker login --help
+    This is very useful command its can use get information for any other command for example you can use 
+    **docker images --help , docker run --help , docker login --help**
 
 1. docker login
-                  This command use you can login in your dockerhub.com with what are you user name and password created in 
-                  dockerhub
+       This command use you can login in your dockerhub.com with what are you user name and password created in dockerhub
 
  ## Images
 
 1. docker images
 
-                  This gives list of all images.
+     This gives list of all images.
 
 1. docker pull
 
-                  This is use pull image from docker hub repository.
-                  
-                  for example 
-                              docker pull ubuntu
+     This is use pull image from docker hub repository.for example 
+     **docker pull ubuntu**
 
 1. docker rmi
 
-             This is use for remove images you can check all command docker rmi --help
+    This is use for remove images you can check all **command docker rmi --help**
 
-            But if you want remove image from docker then use command docker rmi <image id>
+    But if you want remove image from docker then use command **docker rmi <image id>**
 
 
 
@@ -92,7 +89,7 @@ in this command ec2-user is user id
 
 1. docker ps
 
-     In docker ps now show all command so use docker ps --help  If you use docker ps that is give running
+     In docker ps now show all command so use **docker ps --help**  If you use docker ps that is give running
 
 1. docker run
                    
