@@ -93,7 +93,8 @@ in this command ec2-user is user id
 
 1. docker run
                    
-    This command is use for run images for example **docker run ubuntu** if image is not in local docker
+    This command is use for run images for example **docker run ubuntu** if image is not in local docker then pull from 
+    docker hub
 
 1. docker start
 
