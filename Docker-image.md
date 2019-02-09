@@ -15,5 +15,7 @@ In other word you can say Docker images are templets used to create Docker conta
 
 save file with name as **DockerFile**
 
+ADD – Defines files to copy from the Host file system onto the Container
+ADD ./local/config.file /etc/service/config.file
 
 
