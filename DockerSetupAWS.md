@@ -89,7 +89,8 @@ in this command ec2-user is user id
 
 1. docker ps
 
-     In docker ps now show all command so use **docker ps --help**  If you use docker ps that is give running
+     In docker ps now show all command so use **docker ps --help**  If you use **docker ps** that is give running 
+     container only if you want show all container list then use **docker ps -a**
 
 1. docker run
                    
