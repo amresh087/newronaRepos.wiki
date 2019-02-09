@@ -13,7 +13,10 @@ In other word you can say Docker images are templets used to create Docker conta
                            ENTRYPOINT ["java", "-jar", "hello-server.jar"]
 
 
-save file with name as **DockerFile**
+save file with name as **Dockerfile**
+
+
+# Command for create Dockerfile
 
 **ADD –** Defines files to copy from the Host file system onto the Container
 
