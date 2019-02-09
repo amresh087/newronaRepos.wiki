@@ -125,8 +125,14 @@ in this command ec2-user is user id
 
 ## System
 
-1. docker start
+1. docker stats
+
+   This command is use for check memory uses and cpu uses, the input output. Now press ctrl+C then you can come out side.
+
 1. docker system df
+   
+    If you want check disk uses of docker then it can show images size, container size, local volumes size and Build Cache
+
 1. docker system prune
 
 
