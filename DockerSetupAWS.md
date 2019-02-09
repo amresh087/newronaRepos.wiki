@@ -136,6 +136,10 @@ in this command ec2-user is user id
 
 1. docker system prune
 
+   This command is use remove unused data **docker system prune** like you can say if container is not running then its 
+   remove, if volume is not used by any container then volume also remove and image is not used by any container then 
+   images is also remove.
+
 
 
 
