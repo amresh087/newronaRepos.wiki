@@ -15,6 +15,15 @@ In other word you can say Docker images are templets used to create Docker conta
 
 save file with name as **Dockerfile**
 
+# Then run the below docker build command for create images
+
+           docker build -f Dockerfile -t hello-server .
+       
+          Here **-f** is used for Name of the Dockerfile (Default is Path/Dockerfile ) and **Dockerfile**  is docker file
+          -t is used tag list (Name and optionally a tag in the 'name:tag')
+
+
+
 
 # Command for create Dockerfile
 
