@@ -25,5 +25,17 @@ docker-compose version
 
 **Step 2 -->** create docker compose file at any location on our system and file name **docker-compose.yml**
 
+on terminal / putty
+
+           pwd
+
+           cd ..
+
+           sudo mkdir dockercomposefile
+
+           cd dockercomposefile
+
+
+
 
 
