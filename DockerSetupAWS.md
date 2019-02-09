@@ -94,12 +94,29 @@ in this command ec2-user is user id
 1. docker run
                    
     This command is use for run images for example **docker run ubuntu** if image is not in local docker then pull from 
-    docker hub
+    Docker Hub
+    
+    **docker  run -it ubuntu**
+
+     Here **-it** is interactive mode That means now you will have bash session inside the container, so you can ls, 
+     mkdir, or do any bash command inside the container. So the by default you enter in bash mean if you want run docker 
+     command then open new terminal.
+
+     Otherwise you can use **exit** for come outside of container 
+    
 
 1. docker start
 
+   After run images then its created docker container id. Now you can use container id for start and stop
+
+   **docker start container_id**
+
 
 1. docker stop
+
+   Same like start command you can also use stop command
+
+   **docker stop container_id**
 
 ## System
 
