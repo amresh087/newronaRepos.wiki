@@ -103,6 +103,11 @@ in this command ec2-user is user id
      command then open new terminal.
 
      Otherwise you can use **exit** for come outside of container 
+
+
+    Note--> while running ubuntu image then first run  **docker  run -it ubuntu** then created container id now close 
+    putty and again open putty now run **docker ps** then you can find container id.After that you can use **docker star**
+    **container_id** and **docker stop container_id**
     
 
 1. docker start
