@@ -47,6 +47,8 @@ on terminal / putty
            services:
              web:
                image: ngnix
+               ports:
+               - "9090:80"
              database:
                image: redis
 
@@ -54,6 +56,8 @@ on terminal / putty
 Now need save file so **press esc** button
 
 **:wq!** then enter
+
+**Note -->** here in ports section 80 is web server and my host-server 9090
 
 Now you can check data in the file by using command **sudo cat filename**
 
