@@ -25,6 +25,36 @@ save file with name as **Dockerfile**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.
+
+
+
+
+
+.
+
+
+.
+
+.
+
+
+.
+
 # Command for create Dockerfile
 
 **ADD –** Defines files to copy from the Host file system onto the Container
