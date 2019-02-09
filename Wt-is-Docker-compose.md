@@ -35,6 +35,40 @@ on terminal / putty
 
            cd dockercomposefile
 
+           sudo touch docker-compose.yml
+
+           ls
+
+           sudo vi docker-compose.yml
+
+           press i (for insert)
+
+           version: '3'
+           services:
+             web:
+               image: ngnix
+             database:
+               image: redis
+
+
+Now need save file so **press esc** button
+
+**:wq!** then enter
+
+Now you can check data in the file by using command **sudo cat filename**
+
+sudo cat docker-compose.yml
+
+
+**Step 3 -->** check validity of the file by command **docker-compose config** if not throw errors show file content then yml file is good. Otherwise problem in yml file
+
+**Step 4 -->** Run docker compose file
+
+1. **docker-compose up**
+
+1. **docker-compose down**
+
+
 
 
 
