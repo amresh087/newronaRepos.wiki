@@ -73,6 +73,11 @@ sudo cat docker-compose.yml
 1. **docker-compose down**
 
 
+## Scale services
+
+docker-compose up -d --scale database = 4
+
+in above command database is defined docker-compose as service so redis run 4 container 
 
 
 
