@@ -46,7 +46,7 @@ on terminal / putty
            version: '3'
            services:
              web:
-               image: ngnix
+               image: nginx
                ports:
                - "9090:80"
              database:
