@@ -69,6 +69,28 @@ here 8080 is port of docker server port and exposing 2019 (localhost)
 
 here 5000 in jenkins API port and expose also on same port 
 
+Now you can access with public ip and port
+
+http://18.191.149.29:2019/
+
+
+After when you start jenkins on docker in console display that is Admin pass after you can set your user and pass
+
+**37c7438c6c9f444ebd5e40e92c03a907**
+
+Now you create one job **Testjob** in Jenkins
+
+
+### Now run another jenkins container for sharing volume
+
+**docker run --name myjenkins2 -v myvolume1:/var/jenkins_home -p 2020:8080  -p 6000:5000 jenkins**
+
+Now you can access http://18.191.149.29:2020/   here you can see one job already created called **Testjob**
+
+
+
+
+
 
 
 
