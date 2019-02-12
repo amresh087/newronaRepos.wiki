@@ -4,7 +4,7 @@ After connect ec2 machine then run command
 
 this command give all details of Linux machine which kernel version is used in this system.
 
-# command for Install docker
+# command for Install docker in Linux machine
 
 **sudo yum -y update**
 
@@ -19,7 +19,34 @@ After install docker then verified type command
 Now first start docker service
 
 **sudo service docker start**
+***
 
+
+# command for Install docker in Ubuntu machine
+
+
+**sudo apt update**
+
+**sudo apt install apt-transport-https ca-certificates curl software-properties-common**
+
+**curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -**
+
+**sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"**
+
+**sudo apt update**
+
+**apt-cache policy docker-ce**
+
+**sudo apt install docker-ce**
+
+**sudo systemctl status docker**
+
+**sudo usermod -aG docker ${USER}**
+
+
+close terminal then open new terminal
+
+***
 
 
 Now you can check all command of docker 
