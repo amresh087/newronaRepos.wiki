@@ -1,3 +1,7 @@
+
+**If two objects are equal according to the equals(Object) method, then calling the hashcode() method on each of the two objects must produce the same integer result.**
+
+
 In order to achieve a fully working custom equality mechanism, it is mandatory to override **hashcode()** each time you override **equals()**. Follow the tips below and you'll never have leaks in your custom equality mechanism:
 
 * If two objects are equal, they MUST have the same hash code.
