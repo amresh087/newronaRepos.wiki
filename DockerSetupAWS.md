@@ -3,7 +3,7 @@ After connect ec2 machine then run command
 **uname -r**
 
 this command give all details of Linux machine which kernel version is used in this system.
-
+***
 # command for Install docker in Linux machine
 
 **sudo yum -y update**
@@ -19,9 +19,23 @@ After install docker then verified type command
 Now first start docker service
 
 **sudo service docker start**
+
+
+Now you can check all command of docker 
+
+**sudo docker info**
+
+Now if you want **stop docker** service 
+
+**sudo service docker stop**
+
+Now if you want remove docker
+
+**sudo yum remove docker**
+
+
+
 ***
-
-
 # command for Install docker in Ubuntu machine
 
 
@@ -43,8 +57,6 @@ Now first start docker service
 
 **sudo usermod -aG docker ${USER}**
 
-
-
 **sudo service jenkins stop**
 
 **sudo apt-get remove --purge jenkins**
@@ -53,19 +65,6 @@ Now first start docker service
 close terminal then open new terminal
 
 ***
-
-
-Now you can check all command of docker 
-
-**sudo docker info**
-
-Now if you want **stop docker** service 
-
-**sudo service docker stop**
-
-Now if you want remove docker
-
-**sudo yum remove docker**
 
 ## Now you add uses to the docker group so the no need to ever time type sudo command for run docker command
 
