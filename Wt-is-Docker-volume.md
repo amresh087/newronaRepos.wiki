@@ -48,7 +48,28 @@ Decoupling container from storage. Shared volume (storage/data) among diff conta
 Now for example pull Jenkins and run diff container and uses same volume.
 
 
-docker pull jenkins
+**docker pull jenkins**
+
+
+** docker run --name myjenkins1 -v myvolume1:/var/jenkins_home -p 2019:8080  -p 5000:5000 jenkins**
+
+In this command **--name myjenkins1** is used for giving the name of container
+
+**-v** is used for volume its take two arguments **source:destination** here **myvolume1** is source and **/var/jenkins_home**
+is destination
+
+you can get jenkins storage directory data from dockerhub in jenkins image
+
+
+**-p 2019:8080**
+
+here 8080 is port of docker server port and exposing 2019 (localhost)
+
+**-p 5000:5000**
+
+here 5000 in jenkins API port and expose also on same port 
+
+
 
 
 
