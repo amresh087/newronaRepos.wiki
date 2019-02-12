@@ -44,6 +44,12 @@ Now first start docker service
 **sudo usermod -aG docker ${USER}**
 
 
+
+**sudo service jenkins stop**
+
+**sudo apt-get remove --purge jenkins**
+
+
 close terminal then open new terminal
 
 ***
@@ -168,15 +174,3 @@ in this command ec2-user is user id
    images is also remove.
 
 
-
-
-
-
-
-
-
-
- 
-
-
- 
