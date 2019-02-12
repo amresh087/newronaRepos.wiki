@@ -11,3 +11,8 @@ In order to achieve a fully working custom equality mechanism, it is mandatory t
 * Overriding equals() alone will make your business fail with hashing data structures like: HashSet, HashMap, HashTable ... etc.
 
 * Overriding hashcode() alone doesn't force Java to ignore memory addresses when comparing two objects.
+
+
+
+
+[Summary with Example](https://www.javabrahman.com/corejava/understanding-equals-and-hashcode-contract-when-using-collections-in-java/)
