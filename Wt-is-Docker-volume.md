@@ -89,6 +89,20 @@ Now you can access http://18.191.149.29:2020/   here you can see one job already
 
 
 
+### Bind mount
+
+Mean you can use physical location instead of volume
+
+Now first create directory and give permission 
+
+sudo chmod 777 *
+
+**docker run --name myjenkins3 -v /home/ubuntu/jenkins:/var/jenkins_home -p 2021:8080  -p 7000:5000 jenkins**
+
+Now you can go to /home/ubuntu/jenkins and see the data are created
+
+ 
+
 
 
 
