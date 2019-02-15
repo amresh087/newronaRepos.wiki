@@ -35,17 +35,29 @@ After install docker-machine you can verify by below command
 
 
 
-.
-
 
 .
 
 
+.
 
-**Step 1.-->>** create docker machine (to act as nodes for docker swarm)
+
+
+### Step 1.-->> Create docker machine (to act as nodes for docker swarm)
 
 create on machine as manager and other as worker
 
 **docker-machine --help**
 
-docker-machine create -- 
+
+ **docker-machine create --driver virtualbox manager1**
+
+where manager1 node name you can give any name
+
+If you are getting below error then need to one moe command for install VM
+
+Error with pre-create check: "VBoxManage not found. Make sure VirtualBox is installed and VBoxManage is in the path
+
+
+**brew cask install virtualbox**
+
