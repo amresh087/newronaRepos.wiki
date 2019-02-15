@@ -4,6 +4,10 @@ A swarm is a group of machine that are running docker and joined into a cluster.
 
 
 Docker swarm is tool for container orchestration(planning or coordination)
+where **orchestration** managing and controlling multiple docker container as a single service 
+
+On the above work there are multiple tools available like **Docker swarm, Kubernetes, Apache Mesos**  
+
 
 Suppose if we have 100 container. 
 
