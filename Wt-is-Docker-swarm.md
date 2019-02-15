@@ -129,6 +129,8 @@ docker-machine create --driver amazonec2 --amazonec2-access-key AKI**** --amazon
 
 ![](https://github.com/amresh087/imageRepo/blob/master/swarm2.png)
 
+**docker-machine ip manager1**
+
 
 
 
