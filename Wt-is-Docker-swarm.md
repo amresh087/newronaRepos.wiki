@@ -118,10 +118,16 @@ if you set AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY then no need to type ever
 
 or you use 
 
-### docker-machine create --driver amazonec2 --amazonec2-access-key AKI**** --amazonec2-secret-key BOJ****  master1
+docker-machine create --driver amazonec2 --amazonec2-access-key AKI**** --amazonec2-secret-key BOJ****  master1
 
 [More Details link](https://docs.docker.com/machine/examples/aws/)
 
+
+
+
+### Step 2.-->> docker-machine ls
+
+![](https://github.com/amresh087/imageRepo/blob/master/swarm2.png)
 
 
 
