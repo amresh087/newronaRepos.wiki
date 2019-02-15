@@ -19,4 +19,13 @@ So need to do health check on every container.
 
 
 
+Pre-requisites
+1. Docker 1.13 or higher
+1. Docker Machine (pre installed for Docker for Windows and Docker for Mac)
+
+[install docker-machine](https://docs.docker.com/machine/install-machine/#installing-machine-directly)
+
+[docker machine docs](https://docs.docker.com/get-started/part4/)
+
+
 **docker-machine -v**
