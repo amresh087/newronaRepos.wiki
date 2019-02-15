@@ -59,5 +59,9 @@ If you are getting below error then need to one moe command for install VM
 Error with pre-create check: "VBoxManage not found. Make sure VirtualBox is installed and VBoxManage is in the path
 
 
-**brew cask install virtualbox**
+**brew cask install virtualbox**   for Mac
+
+**yum install virtualbox**  for CentOS
+
+**sudo apt-get install virtualbox**  for Ubuntu
 
