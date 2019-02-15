@@ -28,4 +28,24 @@ Pre-requisites
 [docker machine docs](https://docs.docker.com/get-started/part4/)
 
 
+After install docker-machine you can verify by below command
+
+
 **docker-machine -v**
+
+
+
+.
+
+
+.
+
+
+
+**Step 1.-->>** create docker machine (to act as nodes for docker swarm)
+
+create on machine as manager and other as worker
+
+**docker-machine --help**
+
+docker-machine create -- 
