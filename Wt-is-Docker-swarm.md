@@ -49,6 +49,9 @@ create on machine as manager and other as worker
 
 **docker-machine --help**
 
+***
+
+### For local system
 
  **docker-machine create --driver virtualbox manager1**
 
@@ -64,4 +67,62 @@ Error with pre-create check: "VBoxManage not found. Make sure VirtualBox is inst
 **yum install virtualbox**  for CentOS
 
 **sudo apt-get install virtualbox**  for Ubuntu
+
+And also enable virtualization
+***
+
+
+### For EC2 
+
+If you want run docker swarm (docker-machine) then first create **IAM** in aws
+
+
+Open aws console click on **service**
+
+![](https://github.com/amresh087/imageRepo/blob/master/IAM1.png)
+
+
+![](https://github.com/amresh087/imageRepo/blob/master/IAM2.png)
+
+
+![](https://github.com/amresh087/imageRepo/blob/master/IAM3.png)
+
+
+![](https://github.com/amresh087/imageRepo/blob/master/IAM4.png)
+
+
+![](https://github.com/amresh087/imageRepo/blob/master/IAM5.png)
+
+
+![](https://github.com/amresh087/imageRepo/blob/master/IAM6.png)
+
+
+![](https://github.com/amresh087/imageRepo/blob/master/IAM7.png)
+
+
+![](https://github.com/amresh087/imageRepo/blob/master/IAM8.png)
+
+
+![](https://github.com/amresh087/imageRepo/blob/master/IAM91.png)
+
+
+if you set AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY then no need to type every time for running docker-machine
+
+**export AWS_ACCESS_KEY_ID=AKIAJ4H737BX73IJDW5A**
+
+**export AWS_SECRET_ACCESS_KEY=BOJts7NNmda...........(MY SECRETS KEY)**
+
+
+**docker-machine create --driver amazonec2  master1**
+
+
+or you use 
+
+### docker-machine create --driver amazonec2 --amazonec2-access-key AKI**** --amazonec2-secret-key BOJ****  master1
+
+[More Details link](https://docs.docker.com/machine/examples/aws/)
+
+
+
+
 
