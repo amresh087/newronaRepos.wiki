@@ -175,3 +175,19 @@ Now open fourth terminal
 **docker-machine ssh worker3**
 
 
+
+### Step 4--> Initialize  docker swarm 
+
+
+Go to master terminal
+
+**sudo docker swarm init --advertise-addr  18.205.17.178**
+
+you can get docker-machine ip by using **docker-machine ls**
+
+Now you can see below
+
+![](https://github.com/amresh087/imageRepo/blob/master/init%20swarm1.png)
+
+
+
