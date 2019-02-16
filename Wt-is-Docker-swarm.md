@@ -131,7 +131,7 @@ docker-machine create --driver amazonec2 --amazonec2-access-key AKI**** --amazon
 
 ![](https://github.com/amresh087/imageRepo/blob/master/swarm2.png)
 
-**docker-machine ip manager1**
+**docker-machine ip master1**
 
 Now create worker machine 
 
@@ -157,5 +157,21 @@ Now click on OK button then open new screen like below here you can open multipl
 
 ![](https://github.com/amresh087/imageRepo/blob/master/superputty5.png)
 
+
+Now open one terminal
+
+**docker-machine ssh master1**
+
+Now open second terminal
+
+**docker-machine ssh worker1**
+
+Now open third terminal 
+
+**docker-machine ssh worker2**
+
+Now open fourth terminal
+
+**docker-machine ssh worker3**
 
 
