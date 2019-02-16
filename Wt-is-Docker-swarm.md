@@ -115,12 +115,12 @@ if you set AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY  in environment variable 
 **export AWS_SECRET_ACCESS_KEY=BOJts7NNmda...........(MY SECRETS KEY)**
 
 
-**docker-machine create --driver amazonec2  master1**
+**docker-machine create --driver amazonec2  manager1**
 
 
 or you use 
 
-docker-machine create --driver amazonec2 --amazonec2-access-key AKI**** --amazonec2-secret-key BOJ****  master1
+docker-machine create --driver amazonec2 --amazonec2-access-key AKI**** --amazonec2-secret-key BOJ****  manager1
 
 [More Details link](https://docs.docker.com/machine/examples/aws/)
 
