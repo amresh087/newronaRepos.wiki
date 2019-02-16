@@ -247,7 +247,11 @@ sudo docker node inspect worker1
 
 **update**
 
-for example i want image name update on manager terminal 
+for example i update service name so open  manager terminal 
+
+sudo docker service update --image <image name>:<version> serviceName
+
+sudo docker service update --image nginx:1.4.0   web1
 
 
 
