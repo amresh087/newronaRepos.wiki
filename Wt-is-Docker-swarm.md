@@ -255,4 +255,25 @@ sudo docker service update --image nginx:1.4.0   web1
 
 
 
+### Step 9 -->> Shutdown Node 
+
+Open manager terminal
+
+
+docker node update -- availability drain worker1
+
+
+### Step 10 -->> Remove service 
+
+docker service rm web1
+
+docker swarm leave worker1
+
+docker-machine stop worker1
+
+
+
+
+
+
 
