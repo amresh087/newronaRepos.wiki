@@ -222,7 +222,32 @@ Open new terminal
 
 
 
+### Step 7 -->>  Run container on docker swarm
 
+Now go to the Manager Terminal
+
+**sudo docker service create -- replicas 3 -p 9080:80   -- name myweb nginx**
+
+**sudo docker service ps myweb**
+
+
+So here create 1 manager and 2 worker
+
+
+
+
+### Step 8 -->> Scale service up and down
+
+Now go to the Manager Terminal
+
+sudo docker service scale myweb =4
+
+sudo docker node inspect worker1
+
+
+**update**
+
+for example i want image name update on manager terminal 
 
 
 
