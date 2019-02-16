@@ -141,11 +141,21 @@ Now create worker machine
 
 **docker-machine create --driver amazonec2  worker3**
 
+### Step 3. -->> Now Here we need multiple terminal for connect master1 to worker1, worker2, worker3.
 
 Now Here we need multiple terminal for connect master1 to worker1, worker2, worker3. So in putty that is not possible because putty support one session at a time. This problem solved by **superputty**
 
 [Download SuperPuTTY](https://github.com/amresh087/imageRepo/blob/master/SuperPuTTY-1.4.0.9.zip)
 
+After download unzip it and click on the exe now open one window **Note-->** Superputty also need putty if in you system putty not there then install.
+
+![](https://github.com/amresh087/imageRepo/blob/master/superputty3.png)
+
+
+Now click on OK button then open new screen like below here you can open multiple session if you want open same session on 
+4 terminal then click 4 time on green button otherwise you want open separate session then enter ip and other thin then click green button 
+
+![](https://github.com/amresh087/imageRepo/blob/master/superputty5.png)
 
 
 
