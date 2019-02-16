@@ -185,9 +185,15 @@ Go to master terminal
 
 you can get docker-machine ip by using **docker-machine ls**
 
-Now you can see below
+Now you can see below **generate token** for join worker
 
 ![](https://github.com/amresh087/imageRepo/blob/master/init%20swarm1.png)
+
+In master/manager terminal you can run command **docker node ls** but not work other terminal
+
+
+
+
 
 
 
