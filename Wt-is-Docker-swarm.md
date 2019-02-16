@@ -189,7 +189,15 @@ Now you can see below **generate token** for join worker
 
 ![](https://github.com/amresh087/imageRepo/blob/master/init%20swarm1.png)
 
-In master/manager terminal you can run command **docker node ls** but not work other terminal
+In master/manager terminal you can run command **sudo docker node ls** but not work other terminal
+
+### Step 5--> Join worker in swarm
+
+
+ docker swarm join --token SWMTKN-1-00yjv73f9i880jyfr2yetxwjt3cnjw4al0952gyu2ds5ja7ogx-05duudpgykzutxov7hoob3u39 54.84.49.167:2377
+
+
+
 
 
 
