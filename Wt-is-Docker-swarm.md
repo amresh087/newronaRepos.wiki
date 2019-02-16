@@ -106,7 +106,9 @@ Open aws console click on **service**
 ![](https://github.com/amresh087/imageRepo/blob/master/IAM91.png)
 
 
-if you set AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY then no need to type every time for running docker-machine
+if you set AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY  in environment variable then no need to type every time for running docker-machine
+
+**Note  -->** Environment variable set temporary mean if you close putty or terminal then variable remove. Next time you need set again.   
 
 **export AWS_ACCESS_KEY_ID=AKIAJ4H737BX73IJDW5A**
 
@@ -130,6 +132,15 @@ docker-machine create --driver amazonec2 --amazonec2-access-key AKI**** --amazon
 ![](https://github.com/amresh087/imageRepo/blob/master/swarm2.png)
 
 **docker-machine ip manager1**
+
+Now create worker machine 
+
+**docker-machine create --driver amazonec2  worker1**
+
+**docker-machine create --driver amazonec2  worker2**
+
+**docker-machine create --driver amazonec2  worker3**
+
 
 
 
