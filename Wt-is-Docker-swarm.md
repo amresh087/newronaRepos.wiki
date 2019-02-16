@@ -193,8 +193,25 @@ In master/manager terminal you can run command **sudo docker node ls** but not w
 
 ### Step 5--> Join worker in swarm
 
+Open new terminal
 
- docker swarm join --token SWMTKN-1-00yjv73f9i880jyfr2yetxwjt3cnjw4al0952gyu2ds5ja7ogx-05duudpgykzutxov7hoob3u39 54.84.49.167:2377
+**docker-machine ssh worker1** 
+
+ **docker swarm join --token SWMTKN-1-00yjv73f9i880jyfr2yetxwjt3cnjw4al0952gyu2ds5ja7ogx-05duudpgykzutxov7hoob3u39 54.84.49.167:2377**
+
+
+Open new terminal
+
+**docker-machine ssh worker2** 
+
+ **docker swarm join --token SWMTKN-1-00yjv73f9i880jyfr2yetxwjt3cnjw4al0952gyu2ds5ja7ogx-05duudpgykzutxov7hoob3u39 54.84.49.167:2377**
+
+
+Open new terminal
+
+**docker-machine ssh worker2** 
+
+ **docker swarm join --token SWMTKN-1-00yjv73f9i880jyfr2yetxwjt3cnjw4al0952gyu2ds5ja7ogx-05duudpgykzutxov7hoob3u39 54.84.49.167:2377**
 
 
 
