@@ -209,7 +209,7 @@ Open new terminal
 
 Open new terminal
 
-**docker-machine ssh worker2** 
+**docker-machine ssh worker3** 
 
  **docker swarm join --token SWMTKN-1-00yjv73f9i880jyfr2yetxwjt3cnjw4al0952gyu2ds5ja7ogx-05duudpgykzutxov7hoob3u39 54.84.49.167:2377**
 
