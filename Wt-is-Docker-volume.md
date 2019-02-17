@@ -51,7 +51,7 @@ Now for example pull Jenkins and run diff container and uses same volume.
 **docker pull jenkins**
 
 
-** docker run --name myjenkins1 -v myvolume1:/var/jenkins_home -p 2019:8080  -p 5000:5000 jenkins**
+**docker run --name myjenkins1 -v myvolume1:/var/jenkins_home -p 2019:8080  -p 5000:5000 jenkins**
 
 In this command **--name myjenkins1** is used for giving the name of container
 
