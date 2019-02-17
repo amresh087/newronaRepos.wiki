@@ -34,7 +34,7 @@ Decoupling container from storage. Shared volume (storage/data) among diff conta
 
 
 
-                  docker create volume myvolume1
+                  docker volume  create myvolume1
 
                   docker volume ls
 
