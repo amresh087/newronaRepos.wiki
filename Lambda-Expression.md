@@ -21,7 +21,7 @@ This concept come from lambda calculus
 1.  Inside **Anonymous class**  is best uses if interface contain multiple method  **Lamda expression**   is best if interface contain one method only.
 
 
-	     package com.alight.functional;
+	     package com.amresh.functional;
 	
 	     interface interf {
 		   void m1();
