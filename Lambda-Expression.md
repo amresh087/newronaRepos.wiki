@@ -38,6 +38,9 @@ This concept come from lambda calculus
 				
 				System.out.println(x);
 				System.out.println(y);
+                                x=333; //this vaild becuase class level variable
+                                y=99; //invaild becuase method leve or local variable
+
 	
 			};
 	
@@ -58,7 +61,7 @@ This concept come from lambda calculus
 
 **Note-->** Here  y = 20 is treated as final 
 
-Local variable of method which are reference from lamda expression are final 
+Local variable of method which are reference from lamda expression are final. you can not change value of y in lamda expresion
 
 
 
