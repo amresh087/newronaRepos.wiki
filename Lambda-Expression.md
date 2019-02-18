@@ -1,1 +1,8 @@
 This concept come from lambda calculus
+
+### Lamda Programming 
+
+* Enable functional programming in java
+* Write more readable, maintainable and concise code(very less code)  
+* To use api very easily and effectively 
+* To enable parallel process also
