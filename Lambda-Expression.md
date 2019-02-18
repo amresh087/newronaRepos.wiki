@@ -61,7 +61,22 @@ This concept come from lambda calculus
 
 **Note-->** Here  y = 20 is treated as final 
 
-Local variable of method which are reference from lamda expression are final. you can not change value of y in lamda expresion
+Local variable of method which are reference from lamda expression are final. you can not change value of y in lamda expression
 
+
+Note--> The main concept in Lamda expression you can assign function as value in interface. So you can say lamda express pass as argument in method or constructor.
+
+
+for example 
+
+           String s="amresh"; //this store value
+           interf itf = () -> {....} // here can see interface store 
+           Thread t1=new Thread(
+                                 ()->{
+                                       for(int i=0;i<=10;i++)
+                                           System.ou.println(i);  
+
+                                      };
+                                 );
 
 
