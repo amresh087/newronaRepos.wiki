@@ -32,9 +32,10 @@ This concept come from lambda calculus
 		int x = 10;
 	
 		void m2() {
+				int y = 20;
 	
 			interf itf = () -> {
-				int y = 20;
+				
 				System.out.println(x);
 				System.out.println(y);
 	
@@ -52,3 +53,12 @@ This concept come from lambda calculus
 		}
 	
 	    }
+
+
+
+**Note-->** Here  y = 20 is treated as final 
+
+Local variable of method which are reference from lamda expression are final 
+
+
+
