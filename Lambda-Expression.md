@@ -5,4 +5,5 @@ This concept come from lambda calculus
 * Enable functional programming in java
 * Write more readable, maintainable and concise code(very less code)  
 * To use api very easily and effectively 
-* To enable parallel process also
+* To Enable parallel process also
+
