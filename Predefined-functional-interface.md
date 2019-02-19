@@ -12,3 +12,19 @@
          R apply(T t);
        }  
 
+
+**Consumer -->** it is contain accept method and it is not return any things
+
+
+      interface Consumer<T,R>
+       {
+         void accept(T t);
+       }  
+
+
+
+For example
+
+
+
+
