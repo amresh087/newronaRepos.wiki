@@ -62,9 +62,9 @@ For example
 
 
 
-						Supplier<String> s=()->{
+				Supplier<String> s=()->{
 							
-							 String s1[]={"amresh","ellen","anil","Ashok"};
+				String s1[]={"amresh","ellen","anil","Ashok"};
 
 		                     int x=(int)(Math.random() * 3 + 1);
 		                     return s1[x];
