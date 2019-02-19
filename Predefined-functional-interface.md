@@ -62,15 +62,60 @@ For example
 
 
 
-Supplier<String> s=()->{
-   
-                         String s1[]={"amresh","ellen","anil","Ashok"};
+						Supplier<String> s=()->{
+							
+							 String s1[]={"amresh","ellen","anil","Ashok"};
 
-                         int x=(int)(Math.random() * 3 + 1);
-                         return x;
-                        };
+		                     int x=(int)(Math.random() * 3 + 1);
+		                     return s1[x];
+						};
+
+
 
 **Note-->**  Suppler return random value  and here **Math.random()** is return between 0 to 9 
+
+
+
+				package com.alight.functional;
+				
+				import java.util.function.Consumer;
+                               import java.util.function.Supplier;
+				
+				public class ConsumerAndSupplierDemo {
+				
+					public static void main(String[] args) {
+						
+						
+						
+						Consumer<String> c=s->{System.out.println(s);};
+						
+						c.accept("amresh");
+						c.accept("verma");
+						
+						
+						
+						Supplier<String> s=()->{
+							
+							 String s1[]={"amresh","ellen","anil","Ashok"};
+
+		                     int x=(int)(Math.random() * 3 + 1);
+		                     return s1[x];
+						};
+						
+						
+						
+						System.out.println(s.get());
+						System.out.println(s.get());
+						System.out.println(s.get());
+						System.out.println(s.get());
+						System.out.println(s.get());
+						
+						
+				
+					}
+				
+				}
+
 
 
 
