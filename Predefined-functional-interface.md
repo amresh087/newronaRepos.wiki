@@ -1,3 +1,7 @@
+**Functional Interface-->** Functional interface are those whose contain single abstract method
+
+
+
 **Predicate -->** Its take one argument for input type variable then perform some test condition after that its return boolean type because it is contain test()
 
       interface Predicate<T>
