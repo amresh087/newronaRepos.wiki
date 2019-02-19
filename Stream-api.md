@@ -91,5 +91,42 @@
 
 
 
+### Explanation of Java Stream Api
+
+**stream()** is present in **java.util.Collection** interface and this introduce in java 1.8
+
+**filter(Predicate<T> t)** its take Boolean condition
+
+**map(Function<T,R> t)**  Every element present in collection if  we want create equivalent object and doing some operation
+
+### How to collect the value
+
+1. collect()
+
+1. count()
+
+1. sorted(),sorted(Comprartor c)
+
+1. min(Comprartor c)
+
+1. max(Comprartor c)
+
+
+1. **forEach() -->** In this method is pass lamda expression 
+
+1.  toArray() if we want copy collection elements in array 
+
+
+
+
+Stream concept also can use on group of data or Array data that for on method called **Stream.of(T t)**
+
+
+
+
+
+
+
+
 
 
