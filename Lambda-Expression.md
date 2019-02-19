@@ -52,6 +52,18 @@ This concept come from lambda calculus
 	
 			LamdaExample le = new LamdaExample();
 			le.m2();
+
+                      Thread t=new Thread(()->{
+				
+				for(int i=0;i<10;i++)
+				{
+					System.out.println(i);
+				}
+			});
+			
+			t.start();
+
+
 	
 		}
 	
