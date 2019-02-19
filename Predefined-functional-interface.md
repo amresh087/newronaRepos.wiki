@@ -76,31 +76,32 @@ For example
 
 
 
-				package com.alight.functional;
+				package com.amresh.functional;
 				
-				import java.util.function.Consumer;
-                               import java.util.function.Supplier;
+			import java.util.function.Consumer;
+                        import java.util.function.Supplier;
 				
-				public class ConsumerAndSupplierDemo {
+			public class ConsumerAndSupplierDemo {
 				
-					public static void main(String[] args) {
+				public static void main(String[] args) {
 						
 						
 						
-						Consumer<String> c=s->{System.out.println(s);};
+					Consumer<String> c=s->{System.out.println(s);};
 						
-						c.accept("amresh");
-						c.accept("verma");
+					c.accept("amresh");
+					c.accept("verma");
 						
 						
 						
-						Supplier<String> s=()->{
+					Supplier<String> s=()->{
 							
-							 String s1[]={"amresh","ellen","anil","Ashok"};
+					String s1[]={"amresh","ellen","anil","Ashok"};
 
 		                     int x=(int)(Math.random() * 3 + 1);
 		                     return s1[x];
-						};
+						
+                                     };
 						
 						
 						
