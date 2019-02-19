@@ -47,4 +47,33 @@ For example
 				}
 
 
+**Supplier -->** it is also predefined functional interface its take one argument. Which is Return type parameter where consumer take argument as Input type.
 
+
+
+
+      interface Supplier<R>
+       {
+         R get();
+       }  
+
+
+For example
+
+
+
+Supplier<String> s=()->{
+   
+                         String s1[]={"amresh","ellen","anil","Ashok"};
+
+                         int x=(int)(Math.random() * 3 + 1);
+                         return x;
+                        };
+
+**Note-->**  Suppler return random value  and here **Math.random()** is return between 0 to 9 
+
+
+
+
+
+ 
