@@ -25,7 +25,7 @@
 
 For example
 
-				package com.alight.functional;
+				package com.amresh.functional;
 				
 				import java.util.function.Consumer;
 				
