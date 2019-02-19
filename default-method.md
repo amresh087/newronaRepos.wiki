@@ -30,7 +30,7 @@ Now if you compile Test class that time you got compile time error **Duplicate d
 you can solved this problem by overriding m1() in Test class otherwise if you want Left interface default then Test class override m1() in m1 method you call **Left.super.m1();**
  
 
-					package com.alight.functional;
+					package com.amresh.functional;
 					
 					interface Left {
 						default void m1() {
