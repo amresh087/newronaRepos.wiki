@@ -92,3 +92,16 @@ for example
                                  );
 
 
+
+**Zero parameter:**
+
+() -> System.out.println("Zero parameter lambda");
+
+**One parameter:**
+
+(p) -> System.out.println("One parameter: " + p);
+
+**Multiple parameters :**
+
+(p1, p2) -> System.out.println("Multiple parameters: " + p1 + ", " + p2);
+
