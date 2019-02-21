@@ -125,7 +125,7 @@ Stream concept also can use on group of data or Array data that for on method ca
 
 
 
-For Example 
+### For Example 
 
 
                     List<Activity>  activities =  activitiesFactory.getActivities("data"); 
@@ -167,6 +167,19 @@ in java 1.8
 				return false;
 			} ).findFirst();
 
+
+in java 1.7
+             Builder builder =	new JWTClaimsSet.Builder().expirationTime());
+		Map<String, Object> mdata = obj.getMapData();
+		for(String key : mdata.keySet()){
+			builder.claim(key, mdata.get(key));
+		}
+
+
+in java 1.8 
+
+       Builder builder =new JWTClaimsSet.Builder().expirationTime());
+      obj.getMapData().forEach((key,value) -> {builder.claim(key, obj.getMapData().get(key));});
 
 
 
