@@ -169,7 +169,8 @@ in java 1.8
 
 
 in java 1.7
-             Builder builder =	new JWTClaimsSet.Builder().expirationTime());
+               
+               Builder builder =new JWTClaimsSet.Builder().expirationTime());
 		Map<String, Object> mdata = obj.getMapData();
 		for(String key : mdata.keySet()){
 			builder.claim(key, mdata.get(key));
