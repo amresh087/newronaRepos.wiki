@@ -125,6 +125,47 @@ Stream concept also can use on group of data or Array data that for on method ca
 
 
 
+For Example 
+
+
+                    List<Activity>  activities =  activitiesFactory.getActivities("data"); 
+			
+
+in java 1.7
+
+			for(int index =0 ;index < activities.size(); index++) 
+			{
+				Activity activity = activities.get(index);
+				try {
+					if(activity != null && !activity.execute(context))
+					{
+						break;
+					}
+				} catch (Exception e) {
+					if(StringUtils.isNotBlank(e.getMessage()) && e.getMessage().contains("Unauthorized or forbidden access")){
+						context.set("LoginAgain",true);
+						index = 0;
+					}else{
+						throw e;
+					}
+				}
+			}
+			
+			
+in java 1.8
+
+			
+			  activities.stream().filter(activity -> {
+				try {
+					return activity!=null && !activity.execute(context);
+				} catch (Exception e) {
+					if(StringUtils.isNotBlank(e.getMessage()) && e.getMessage().contains("Unauthorized or forbidden access"))
+						context.set("LoginAgain",true);
+					else
+						try {throw e;} catch (Exception e1) {e1.printStackTrace();}	
+				}
+				return false;
+			} ).findFirst();
 
 
 
