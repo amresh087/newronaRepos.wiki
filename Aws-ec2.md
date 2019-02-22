@@ -20,11 +20,14 @@
 [Create Subnet in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-subnet)
 
 
-**Step4-->**
+**Step5-->**
 
 [Create Route Table in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-routeTable)
 
 
+**Step6-->**
+
+[Lunch ec2 instance in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-ec2-instance)
 
 
 
