@@ -1,12 +1,16 @@
 # After login free aws account then go to ec2 dashboard
 
+**Step1-->**
+
 [Create key pair in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-keypair)
 
-![](https://github.com/amresh087/imageRepo/blob/master/aws0.png)
 
-After create key pair and download it.
+**Step2-->**
 
-![](https://github.com/amresh087/imageRepo/blob/master/aws00.png)
+[Create VPC in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-vpc)
+
+
+
 
 Now create ec2 instance and lunch it
 
