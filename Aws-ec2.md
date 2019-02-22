@@ -31,19 +31,6 @@
 
 
 
-Now create ec2 instance and lunch it
-
-![](https://github.com/amresh087/imageRepo/blob/master/aws1.png) 
-
-![](https://github.com/amresh087/imageRepo/blob/master/aws2.png)
-
-![](https://github.com/amresh087/imageRepo/blob/master/aws3.png)
-
-![](https://github.com/amresh087/imageRepo/blob/master/aws4.png)
-
-![](https://github.com/amresh087/imageRepo/blob/master/aws5.png)
-
-
 # Now download two software for connect aws ec2
 1. [puttygen](https://github.com/amresh087/imageRepo/blob/master/puttygen.exe)
 1. [putty-64bit-0.70-installer](https://github.com/amresh087/imageRepo/blob/master/putty-64bit-0.70-installer.msi)
