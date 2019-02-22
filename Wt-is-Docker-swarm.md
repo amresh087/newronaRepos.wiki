@@ -74,36 +74,9 @@ And also enable virtualization
 
 ### For EC2 
 
-If you want run docker swarm (docker-machine) then first create **IAM** in aws
+If you want run docker swarm (docker-machine) then first create **IAM** in aws  
 
-
-Open aws console click on **service**
-
-![](https://github.com/amresh087/imageRepo/blob/master/IAM1.png)
-
-
-![](https://github.com/amresh087/imageRepo/blob/master/IAM2.png)
-
-
-![](https://github.com/amresh087/imageRepo/blob/master/IAM3.png)
-
-
-![](https://github.com/amresh087/imageRepo/blob/master/IAM4.png)
-
-
-![](https://github.com/amresh087/imageRepo/blob/master/IAM5.png)
-
-
-![](https://github.com/amresh087/imageRepo/blob/master/IAM6.png)
-
-
-![](https://github.com/amresh087/imageRepo/blob/master/IAM7.png)
-
-
-![](https://github.com/amresh087/imageRepo/blob/master/IAM8.png)
-
-
-![](https://github.com/amresh087/imageRepo/blob/master/IAM91.png)
+[Step for creation IAM](https://github.com/amresh087/newronaRepos/wiki/Aws-IAM)
 
 
 if you set AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY  in environment variable then no need to type every time for running docker-machine
