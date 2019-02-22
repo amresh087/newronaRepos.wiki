@@ -20,6 +20,12 @@
 [Create Subnet in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-subnet)
 
 
+**Step4-->**
+
+[Create Subnet in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-routeTable)
+
+
+
 
 
 Now create ec2 instance and lunch it
