@@ -22,8 +22,6 @@ On Aws Dashboard click on **Services --> Search VPC --> Click**
 **Step 6 -->**
 ![](https://github.com/amresh087/imageRepo/blob/master/internetgate5.png)
 
-
-
-
-
+**Step 7 -->**
+![](https://github.com/amresh087/imageRepo/blob/master/internetgate6.png)
 
