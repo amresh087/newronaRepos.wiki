@@ -10,6 +10,11 @@
 [Create VPC in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-vpc)
 
 
+**Step3-->**
+
+[Create Internet Gateway in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-internetgateway)
+
+
 
 
 Now create ec2 instance and lunch it
