@@ -22,7 +22,7 @@
 
 **Step4-->**
 
-[Create Subnet in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-routeTable)
+[Create Route Table in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-routeTable)
 
 
 
