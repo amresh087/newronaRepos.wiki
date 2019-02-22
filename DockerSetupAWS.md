@@ -57,9 +57,9 @@ Now if you want remove docker
 
 **sudo usermod -aG docker ${USER}**
 
-**sudo service jenkins stop**
+Now if you want **stop docker** service 
 
-**sudo apt-get remove --purge jenkins**
+**sudo service docker stop**
 
 
 close terminal then open new terminal
