@@ -15,6 +15,11 @@
 [Create Internet Gateway in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-internetgateway)
 
 
+**Step4-->**
+
+[Create Subnet in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-subnet)
+
+
 
 
 Now create ec2 instance and lunch it
