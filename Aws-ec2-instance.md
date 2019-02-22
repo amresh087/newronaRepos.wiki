@@ -34,6 +34,10 @@ Now create ec2 instance and lunch it
 
 ![](https://github.com/amresh087/imageRepo/blob/master/instance7.png)
 
+**Step9-->>**
 
+![](https://github.com/amresh087/imageRepo/blob/master/aws5.png)
 
+**Step10-->>**
 
+![](https://github.com/amresh087/imageRepo/blob/master/aws6.png)
