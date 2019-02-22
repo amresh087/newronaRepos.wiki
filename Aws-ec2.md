@@ -1,6 +1,6 @@
 # After login free aws account then go to ec2 dashboard
 
-
+[Create key pair in aws](https://github.com/amresh087/newronaRepos/wiki/Aws-keypair)
 
 ![](https://github.com/amresh087/imageRepo/blob/master/aws0.png)
 
