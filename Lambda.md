@@ -86,13 +86,19 @@ Now we need to go your lammdda fuction under code tab
 
 ![image](https://user-images.githubusercontent.com/14867564/217521101-c8a17c6d-9877-4aa6-9af1-5a93fecdd1ca.png)
 
-Upload your jar files
+Upload your jar files by import below code
+
+https://github.com/amresh087/aws-lambda-s3-dynamodb-demo
 
 Now we need to edit runtime setting
 
 ![image](https://user-images.githubusercontent.com/14867564/217522407-8a87e97a-6695-4d23-8b3a-5328803fc665.png)
 
 ![image](https://user-images.githubusercontent.com/14867564/217522699-a4a38a60-a21e-4f68-9758-7fcbec2f462e.png)
+
+
+Now we need to upload data file in your s3 bucket
+
 
  
 
