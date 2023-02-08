@@ -99,6 +99,14 @@ Now we need to edit runtime setting
 
 Now we need to upload data file in your s3 bucket
 
+save below data in json file like employee.json
+
+`{`
+`"empId": "1009",`
+`"name": "anish",`
+`"email": "anishverma@gmail.com"`
+`}`
+
 
  
 
