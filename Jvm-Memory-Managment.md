@@ -2,8 +2,6 @@
 
 ![](https://github.com/amresh087/imageRepo/blob/master/jvm%20memory%201.png)
 
-
-
 1. Jvm memory 
 
 1. Heap, GC
