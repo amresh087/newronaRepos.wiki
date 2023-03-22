@@ -41,7 +41,10 @@
 
                                       JVM High Level Components
 
-![](https://github.com/amresh087/imageRepo/blob/master/jvm%20memory%203.png)
+
+
+![image](https://user-images.githubusercontent.com/14867564/226828068-ff557b8b-e221-42e9-a592-fb3318994867.png)
+
 
 **young Genration -->** young genration space is a place where all the newly created go in. This is part of the heap all the new object are created in young generation. Once young generation filled up the garbage collector kick up and this type of garbage collector is called minor garbage collector (**Minor GC**)  
 
