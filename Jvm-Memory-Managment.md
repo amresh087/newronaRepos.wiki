@@ -1,6 +1,7 @@
                                          Jvm Memory Managment
 
-![](https://github.com/amresh087/imageRepo/blob/master/jvm%20memory%201.png)
+![image](https://user-images.githubusercontent.com/14867564/226827284-83287302-3f99-47c6-8334-aab2204fe373.png)
+
 
 
 1. Jvm memory 
