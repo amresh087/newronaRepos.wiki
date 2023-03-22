@@ -13,7 +13,9 @@
 
                                    Componet of java memory management
 
-![](https://github.com/amresh087/imageRepo/blob/master/jvm%20memory%202.png)
+
+![image](https://user-images.githubusercontent.com/14867564/226827783-265e5e09-ff8a-4be0-b096-9f3e3a480b08.png)
+
 
 **Heap-->**  This is a place where all of object reside.
 
