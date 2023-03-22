@@ -69,7 +69,9 @@ The  Garbage collection which happened in old generation is called Major garbage
 # Where are the Object Store Heap, Stack, Perm Gen Deeply Flow Diagram
 
 
-![](https://github.com/amresh087/imageRepo/blob/master/hole%20jvm%20memory%20management.png)
+
+![image](https://user-images.githubusercontent.com/14867564/226828498-8ac40aa9-e471-4377-8f37-9ae1c72e3828.png)
+
 
 
 
