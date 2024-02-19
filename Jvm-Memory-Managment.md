@@ -129,7 +129,7 @@ CMS collector on young generation uses the same algorithm as that of the paralle
 Garbage First Collector doesn’t work like other collectors and there is no concept of Young and Old generation space. It divides the heap space into multiple equal-sized heap regions. When a garbage collection is invoked, it first collects the region with lesser live data
 
 
-***6. ZGC [Answer][https://www.baeldung.com/jvm-zgc-garbage-collector]** 
+**6. ZGC [Answer][https://www.baeldung.com/jvm-zgc-garbage-collector]** 
 
 # Perm Gen vs Meta Space
 
