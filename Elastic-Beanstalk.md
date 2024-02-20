@@ -1,1 +1,1 @@
-Elastic Beanstalk [Answer](https://medium.com/edureka/aws-elastic-beanstalk-647ae1d35e2)
+Elastic Beanstalk [Answer](https://medium.com/edureka/aws-elastic-beanstalk-647ae1d35e2) [Answer](https://k21academy.com/amazon-web-services/aws-devops/aws-elastic-beanstalk/)
