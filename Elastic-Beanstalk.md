@@ -1,1 +1,1 @@
-Elastic Beanstalk
+Elastic Beanstalk [Answer](https://medium.com/edureka/aws-elastic-beanstalk-647ae1d35e2)
