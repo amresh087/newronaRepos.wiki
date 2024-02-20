@@ -1,3 +1,12 @@
+## Elastic Container Service
+ 
+ In there are two type of lunch type
+1. EC2
+2. Forgot 
+
+
+
+
 To deploy a Spring Boot application on AWS Elastic Container Service (ECS), you'll typically follow these general steps:
 
 1. **Containerize your Spring Boot application**: You need to create a Docker image of your Spring Boot application. This involves writing a Dockerfile that defines the environment and dependencies required to run your application.
