@@ -1,4 +1,7 @@
-[AllFeature for java9](https://www.javaguides.net/p/java-9-tutorial.html)
+AllFeature for java9 [Answer1](https://www.geeksforgeeks.org/java-9-features-with-examples/) [Answer2](https://www.javaguides.net/p/java-9-tutorial.html)
+
+
+
 
 * JShell
 
