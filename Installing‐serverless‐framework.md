@@ -31,6 +31,7 @@ Now download secret key then open cmd
         serverless config credentials --provider aws --key AKIA2F3SKIOELEEJAPYT --secret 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 profile serverless serverless-admin
 
 
+<img width="539" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/68f4c247-16db-4f63-b26a-cda8f8cc7ed7">
 
 
 
