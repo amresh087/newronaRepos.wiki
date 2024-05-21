@@ -35,3 +35,8 @@ Now download secret key then open cmd
 
 ## Deploying first function with serverless
 
+       create serverless create --help
+
+<img width="831" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/2de02283-b72e-42f6-b2bb-ea9bc6d09dc5">
+
+
