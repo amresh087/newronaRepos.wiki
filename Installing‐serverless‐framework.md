@@ -18,5 +18,10 @@ After installation successfully we need to check below command
 
 Now, we need to create IAM Role 
 
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/cc5f5207-8419-486b-b9f6-a95f5749fa18">
 
+After creation of User we can create access key
 
+<img width="815" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c60c0dd9-0876-4a2f-92c8-c13149d74f53">
+
+<img width="764" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/6a677f78-f53e-4730-a179-002675c7626b">
