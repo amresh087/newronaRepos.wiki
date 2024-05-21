@@ -45,3 +45,7 @@ Now download secret key then open cmd
 
 <img width="520" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/6571d4d7-c1ab-41e6-b116-10fded9f984b">
 
+Now we need to install vs code
+
+
+
