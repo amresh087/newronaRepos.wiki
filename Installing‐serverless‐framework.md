@@ -33,3 +33,5 @@ Now download secret key then open cmd
 
 <img width="401" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c79d22fd-9e8b-4a4d-93d1-331fe0eb6425">
 
+## Deploying first function with serverless
+
