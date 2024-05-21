@@ -28,7 +28,7 @@ After creation of User we can create access key
 
 Now download secret key then open cmd
 
-   serverless config credentials --provider aws --key AKIA2F3SKIOELEEJAPYT --secret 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 profile serverless 
+        serverless config credentials --provider aws --key AKIA2F3SKIOELEEJAPYT --secret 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 profile serverless 
    serverless-admin
 
 
