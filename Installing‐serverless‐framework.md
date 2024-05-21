@@ -41,4 +41,6 @@ Now download secret key then open cmd
 
 **Note :- serverless having shortcut sls**
 
+        sls create --template google-python --path hello-world-python
+
 
