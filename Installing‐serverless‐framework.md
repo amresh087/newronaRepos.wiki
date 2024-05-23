@@ -51,7 +51,9 @@ Now we need to install vs code then we can open it in the vs code like below
 
 But above project is python so we need install some more setup. Hence we are not going to use it. Let us we create node.js project
 
+## So let create node js
 
 
+open cmd -> sls---- enter
 
 
