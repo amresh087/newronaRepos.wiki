@@ -56,4 +56,11 @@ But above project is python so we need install some more setup. Hence we are not
 
 open cmd -> sls  ----> enter
 
+<img width="304" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/ed1683a4-777c-40f6-82d1-a2e6fd773a66">
 
+Now select first option AWS --> Node js --> Starter --->Enter
+
+Enter project name then enter
+
+<img width="560" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/35a5f5ee-5d9f-4fa4-a0d5-f334a56b6efc">
+ 
