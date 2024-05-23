@@ -63,4 +63,16 @@ Now select first option AWS --> Node js --> Starter --->Enter
 Enter project name then enter
 
 <img width="560" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/35a5f5ee-5d9f-4fa4-a0d5-f334a56b6efc">
+
+First time it will open one url in browser now you need to register in serverless web site because it is open in Brower URL or you can direct login by using github user and password
+
+<img width="502" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c783479b-6d29-4cb7-98ba-987daa730bde">
+
+Now project is created and asking for deployment then y
+
+<img width="561" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/1f94b01c-8b19-46fa-8ea4-48abe0b87eda">
+
+
+
+  
  
