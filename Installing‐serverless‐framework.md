@@ -45,7 +45,13 @@ Now download secret key then open cmd
 
 <img width="520" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/6571d4d7-c1ab-41e6-b116-10fded9f984b">
 
-Now we need to install vs code
+Now we need to install vs code then we can open it in the vs code like below
+
+<img width="308" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/ae176881-13e8-43a7-9a0a-419ccde90ea1">
+
+But above project is python so we need install some more setup. Hence we are not going to use it. Let us we create node.js project
+
+
 
 
 
