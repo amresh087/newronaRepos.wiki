@@ -54,6 +54,6 @@ But above project is python so we need install some more setup. Hence we are not
 ## So let create node js
 
 
-open cmd -> sls---- enter
+open cmd -> sls  ----> enter
 
 
