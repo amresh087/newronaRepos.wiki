@@ -77,9 +77,8 @@ Now project is created and asking for deployment then y
 
 <img width="561" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/1f94b01c-8b19-46fa-8ea4-48abe0b87eda">
 
-Now, getting error due permission issue
+<img width="374" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/9fd18891-2181-4e5a-8e49-fd5947a005ee">
 
-<img width="638" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/b67bc493-e2c4-4bae-bb4c-9eeeb527c2e4">
 
 
 
