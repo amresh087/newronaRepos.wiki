@@ -80,7 +80,10 @@ Now project is created and asking for deployment then y
 <img width="374" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/9fd18891-2181-4e5a-8e49-fd5947a005ee">
 
 
+Now aws lamda function is deployed successfully 
 
+
+<img width="847" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/f2f9bb5d-40a5-4d21-9110-ccfdbafc910d">
 
 
   
