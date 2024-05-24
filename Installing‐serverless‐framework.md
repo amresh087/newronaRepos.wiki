@@ -6,7 +6,10 @@ Before installation of serverless framework first we need to install node js
 
 <img width="264" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/31bd4934-6fdd-4f9d-8955-ab58f4fffdf4">
 
-Now we need to install serverless
+**Now install aws CLI so for in google type aws cli then .msi installer download then click click then It will installed successfully**
+
+
+**Now we need to install serverless**
 
       npm install -g serverless
 
