@@ -154,6 +154,9 @@ Now refresh aws lamda then it will show update code
 
 <img width="600" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/8918ee0b-8c46-432a-8d77-194bb9047df0">
 
+If you want to deploy every thing then we need to use below command
+
+      sls depoly
 
 
 
