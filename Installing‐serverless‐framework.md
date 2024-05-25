@@ -245,6 +245,17 @@ Here we have defind there are two function called hello-short-timeout and hello-
           return "another hello world"
 
     
+Here we have added sleep method for 4ms but I have set timeout in first method 3ms and second method 6ms. Hence first method will throw timeout error and second function will give response
+
+
+<img width="684" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/4b075ec7-3701-4255-a367-0be26ffed671">
+
+<img width="649" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/bc217e59-41a5-46e2-8942-845feb01ff79">
+
+
+<img width="649" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/8c28442b-b404-4882-990e-75593d81fb43">
+
+<img width="649" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/98c60f92-9d5e-4c8d-8acb-b2840875466f">
 
 
 
