@@ -162,7 +162,7 @@ But if you want to deploy only function then we can use
 
      sls deploy function -f <function name>
 
-     sls deploy function -f mytestdemo
+     sls deploy function -f myfunction
 
  
   
