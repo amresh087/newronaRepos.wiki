@@ -204,3 +204,132 @@ By using serverless we can create any type of project like maven java project, n
 <img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/d6775650-85c0-43c4-bd60-146df0f7a8d3">
 
 <img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/a0a1347c-6503-45d1-9d52-123da291723d">
+
+## Functions Timeout and Memory
+
+let create python project you can create any project after that we need to add config in serverless.yml file
+
+<img width="662" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/8090e585-2b48-4020-870b-b4735a5a90eb">
+ 
+
+    # Welcome to Serverless!
+    #
+    # This file is the main config file for your service.
+    # It's very minimal at this point and uses default values.
+    # You can always add more config options for more control.
+    # We've included some commented out config examples here.
+    # Just uncomment any of them to get that config option.
+    #
+    # For full config options, check the docs:
+    #    docs.serverless.com
+    #
+    # Happy Coding!
+
+   service: my-aws-python3-demo
+   # app and org for use with dashboard.serverless.com
+   #app: your-app-name
+   #org: your-org-name
+
+   # You can pin your service to only deploy with a specific Serverless version
+   # Check out our docs for more details
+   frameworkVersion: '3'
+
+   provider:
+     name: aws
+     runtime: python3.9
+
+   # you can overwrite defaults here
+   #  stage: dev
+   #  region: us-east-1
+
+   # you can add statements to the Lambda function's IAM Role here
+   #  iam:
+   #    role:
+   #      statements:
+   #        - Effect: "Allow"
+   #          Action:
+   #            - "s3:ListBucket"
+   #          Resource: { "Fn::Join" : ["", ["arn:aws:s3:::", { "Ref" : "ServerlessDeploymentBucket" } ] ]  }
+   #        - Effect: "Allow"
+   #          Action:
+   #            - "s3:PutObject"
+   #          Resource:
+   #            Fn::Join:
+   #              - ""
+   #              - - "arn:aws:s3:::"
+   #                - "Ref" : "ServerlessDeploymentBucket"
+   #                - "/*"
+
+   # you can define service wide environment variables here
+   #  environment:
+   #    variable1: value1
+
+   # you can add packaging information here
+   #package:
+   #  patterns:
+   #    - '!exclude-me.py'
+   #    - '!exclude-me-dir/**'
+   #    - include-me.py
+   #    - include-me-dir/**
+
+   functions:
+     hello:
+       handler: handler.hello
+   #    The following are a few example events you can configure
+   #    NOTE: Please make sure to change your handler code to work with those events
+   #    Check the event documentation for details
+   #    events:
+   #      - httpApi:
+   #          path: /users/create
+   #          method: get
+   #      - websocket: $connect
+   #      - s3: ${env:BUCKET}
+   #      - schedule: rate(10 minutes)
+   #      - sns: greeter-topic
+   #      - stream: arn:aws:dynamodb:region:XXXXXX:table/foo/stream/1970-01-01T00:00:00.000
+   #      - alexaSkill: amzn1.ask.skill.xx-xx-xx-xx
+   #      - alexaSmartHome: amzn1.ask.skill.xx-xx-xx-xx
+   #      - iot:
+   #          sql: "SELECT * FROM 'some_topic'"
+   #      - cloudwatchEvent:
+   #          event:
+   #            source:
+   #              - "aws.ec2"
+   #            detail-type:
+   #              - "EC2 Instance State-change Notification"
+   #            detail:
+   #              state:
+   #                - pending
+   #      - cloudwatchLog: '/aws/lambda/hello'
+   #      - cognitoUserPool:
+   #          pool: MyUserPool
+   #          trigger: PreSignUp
+   #      - alb:
+   #          listenerArn: arn:aws:elasticloadbalancing:us-east-1:XXXXXX:listener/app/my-load-balancer/50dc6c495c0c9188/
+   #          priority: 1
+   #          conditions:
+   #            host: example.com
+   #            path: /hello
+
+   #    Define function environment variables here
+   #    environment:
+   #      variable2: value2
+
+   # you can add CloudFormation resource templates here
+   #resources:
+   #  Resources:
+   #    NewResource:
+   #      Type: AWS::S3::Bucket
+   #      Properties:
+   #        BucketName: my-new-bucket
+   #  Outputs:
+   #     NewOutput:
+   #       Description: "Description for the output"
+   #       Value: "Some output value"
+
+
+
+
+
+
+
