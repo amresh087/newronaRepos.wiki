@@ -36,23 +36,23 @@ Now download secret key then open cmd
         serverless config credentials --provider aws --key AKIA2F3SKIOELEEJAPYT --secret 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 --profile serverless-admin
 
 
-<img width="401" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c79d22fd-9e8b-4a4d-93d1-331fe0eb6425">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c79d22fd-9e8b-4a4d-93d1-331fe0eb6425">
 
 ## Deploying first function with serverless
 
        create serverless create --help
 
-<img width="831" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/2de02283-b72e-42f6-b2bb-ea9bc6d09dc5">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/2de02283-b72e-42f6-b2bb-ea9bc6d09dc5">
 
 **Note :- serverless having shortcut sls**
 
         sls create --template google-python --path hello-world-python
 
-<img width="520" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/6571d4d7-c1ab-41e6-b116-10fded9f984b">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/6571d4d7-c1ab-41e6-b116-10fded9f984b">
 
 Now we need to install vs code then we can open it in the vs code like below
 
-<img width="308" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/ae176881-13e8-43a7-9a0a-419ccde90ea1">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/ae176881-13e8-43a7-9a0a-419ccde90ea1">
 
 But above project is python so we need install some more setup. Hence we are not going to use it. Let us we create node.js project
 
@@ -61,64 +61,64 @@ But above project is python so we need install some more setup. Hence we are not
 
 open cmd -> sls  ----> enter
 
-<img width="304" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/ed1683a4-777c-40f6-82d1-a2e6fd773a66">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/ed1683a4-777c-40f6-82d1-a2e6fd773a66">
 
 Now select first option AWS --> Node js --> Starter --->Enter
 
 Enter project name then enter
 
-<img width="560" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/35a5f5ee-5d9f-4fa4-a0d5-f334a56b6efc">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/35a5f5ee-5d9f-4fa4-a0d5-f334a56b6efc">
 
 First time it will open one url in browser now you need to register in serverless web site because it is open in Brower URL or you can direct login by using github user and password
 
-<img width="502" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c783479b-6d29-4cb7-98ba-987daa730bde">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c783479b-6d29-4cb7-98ba-987daa730bde">
 
 Now project is created and asking for deployment then y
 
-<img width="561" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/1f94b01c-8b19-46fa-8ea4-48abe0b87eda">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/1f94b01c-8b19-46fa-8ea4-48abe0b87eda">
 
-<img width="374" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/9fd18891-2181-4e5a-8e49-fd5947a005ee">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/9fd18891-2181-4e5a-8e49-fd5947a005ee">
 
 
 Now aws lamda function is deployed successfully 
 
 
-<img width="847" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/f2f9bb5d-40a5-4d21-9110-ccfdbafc910d">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/f2f9bb5d-40a5-4d21-9110-ccfdbafc910d">
 
-<img width="417" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c90cf49b-6895-496b-8f28-ead1316aef6a">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c90cf49b-6895-496b-8f28-ead1316aef6a">
 
 ## Test lamda function on aws
 
 Click on the test button --->>
 
-<img width="643" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/cfb13956-0db4-45f3-b18e-da251ad23cfd">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/cfb13956-0db4-45f3-b18e-da251ad23cfd">
 
 Now you need to click on deploy button  -->>
 
-<img width="590" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/9f8dcc0e-5a9b-4062-8e93-8d85b64cef37">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/9f8dcc0e-5a9b-4062-8e93-8d85b64cef37">
 
 Now click on the test button then it will run
 
-<img width="836" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/6c571a66-0da5-4157-ba6a-ea260854793e">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/6c571a66-0da5-4157-ba6a-ea260854793e">
 
 
 ## Now we can open this project in vs code and we can open PowerShell if you want to perform Linux command like ls, pwd etc.
 
-<img width="371" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/0ad74c8f-5e9c-4d6b-8556-c02268c5e94d">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/0ad74c8f-5e9c-4d6b-8556-c02268c5e94d">
 
 if you want to open this project in vs code then type . code command in powershell then it will open in vs code
 
-<img width="454" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/d39cee8e-dedb-4464-8b4b-35684d78b147">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/d39cee8e-dedb-4464-8b4b-35684d78b147">
 
 In this project there are some below important files 
 
 1. .gitignore  : mean if you want to ignore some file or package then we need to in this file like below
 
-<img width="488" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/b33142e4-5de8-491d-92b1-2252b11c3103">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/b33142e4-5de8-491d-92b1-2252b11c3103">
 
 2. most important file is serverless.yml -> in this file function name is configure  
 
-<img width="461" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/06f355fb-7032-4af0-bf0b-d01fb4a349a0">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/06f355fb-7032-4af0-bf0b-d01fb4a349a0">
 
 Here function name and handle is configure mean function is index
 
@@ -126,7 +126,7 @@ Here function name and handle is configure mean function is index
 
 what function name is configure in serverless yml same name can use as file name called index.js 
 
-<img width="548" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/4d74c0a1-7265-42a1-a016-25d99285240e">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/4d74c0a1-7265-42a1-a016-25d99285240e">
 
 
 ## Now let update some thing in code and deploy again 
@@ -148,11 +148,11 @@ what function name is configure in serverless yml same name can use as file name
 
 ## Re-deploy then run sls deploy in cmd
 
-<img width="399" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/1d9b8227-45c9-4734-afad-db57ecd7fb2e">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/1d9b8227-45c9-4734-afad-db57ecd7fb2e">
 
 Now refresh aws lamda then it will show update code
 
-<img width="600" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/8918ee0b-8c46-432a-8d77-194bb9047df0">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/8918ee0b-8c46-432a-8d77-194bb9047df0">
 
 If you want to deploy every thing then we need to use below command
 
@@ -195,8 +195,8 @@ By using serverless we can create any type of project like maven java project, n
 1. Resource
 1. Service
 
-<img width="521" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/42642cbd-d262-4d10-a1bb-d15734d2e183">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/42642cbd-d262-4d10-a1bb-d15734d2e183">
 
-<img width="521" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/02b8f8fb-591e-4692-8de7-23cf094b3877">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/02b8f8fb-591e-4692-8de7-23cf094b3877">
 
 
