@@ -100,6 +100,17 @@ In this project there are some below important files
 
 <img width="488" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/b33142e4-5de8-491d-92b1-2252b11c3103">
 
+2. most important file is serverless.yml -> in this file function name is configure  
 
+<img width="461" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/06f355fb-7032-4af0-bf0b-d01fb4a349a0">
+
+Here function name and handle is configure mean function is index
+
+2. The most important file is index.js
+
+what function name is configure in serverless yml same name can use as file name called index.js 
+
+<img width="548" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/4d74c0a1-7265-42a1-a016-25d99285240e">
+ 
   
  
