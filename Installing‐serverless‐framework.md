@@ -257,18 +257,4 @@ Here we have added sleep method for 4ms but I have set timeout in first method 3
 
 <img width="649" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/98c60f92-9d5e-4c8d-8acb-b2840875466f">
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="643" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/9e86dc11-385a-4b04-98fa-9f19a038d9bb">
