@@ -1,3 +1,7 @@
+
+[Installing serverless framework setup](https://github.com/amresh087/newronaRepos/wiki/setup%E2%80%90serverless%E2%80%90awscli%E2%80%90vscode)
+
+
 <img width="515" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/e9e3cf89-bda1-488a-a7a0-7f7b2f4ed249">
 
 <img width="515" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/1e2e6750-4837-4739-8549-69a89ce181ff">
