@@ -19,7 +19,7 @@ After installation successfully we need to check below command
 
     serverless 
 
-<img width="764" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/42ec89c7-6d9e-4e55-a79f-538f3096c393">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/42ec89c7-6d9e-4e55-a79f-538f3096c393">
 
 Now, we need to create IAM Role 
 
@@ -27,9 +27,9 @@ Now, we need to create IAM Role
 
 After creation of User we can create access key
 
-<img width="815" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c60c0dd9-0876-4a2f-92c8-c13149d74f53">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c60c0dd9-0876-4a2f-92c8-c13149d74f53">
 
-<img width="764" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/6a677f78-f53e-4730-a179-002675c7626b">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/6a677f78-f53e-4730-a179-002675c7626b">
 
 Now download secret key then open cmd
 
