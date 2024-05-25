@@ -212,5 +212,6 @@ let create python project you can create any project after that we need to add c
 <img width="662" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/8090e585-2b48-4020-870b-b4735a5a90eb">
  
 
-<img width="662" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/26ba0d68-9d17-4c91-944b-ea19750efc88">
+<img width="662" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/40821b40-f926-4fcf-a83a-75822a598b98">
+
 
