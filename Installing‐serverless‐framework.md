@@ -258,3 +258,26 @@ Here we have added sleep method for 4ms but I have set timeout in first method 3
 <img width="649" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/98c60f92-9d5e-4c8d-8acb-b2840875466f">
 
 <img width="643" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/9e86dc11-385a-4b04-98fa-9f19a038d9bb">
+
+### Inheriting Settings from the Provider Property
+
+if you want inherit property then defined in Provider level
+
+      service: my-aws-python3-demo
+      frameworkVersion: '3'
+
+      provider:
+        name: aws
+        runtime: python3.9
+        timeout: 2
+        memorySize: 512
+
+      functions:
+        hello-short-timeout:
+          handler: handler.hello
+          timeout: 3
+          memorySize: 128
+        hello-long-timeout:
+          handler: handler.hello
+          timeout: 6
+          memorySize: 256
