@@ -235,7 +235,7 @@ Now we need add some property in serverless.yml
           memorySize: 256    
 
 
-
+Here we have defind there are two function called hello-short-timeout and hello-long-timeout but both are using same handler called handler.hello
 
 
 
