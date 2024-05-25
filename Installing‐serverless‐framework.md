@@ -1,7 +1,7 @@
 
 [Installing serverless framework setup](https://github.com/amresh087/newronaRepos/wiki/setup%E2%80%90serverless%E2%80%90awscli%E2%80%90vscode)
 
-[Deploying-lamda-by-using-serverless] (https://github.com/amresh087/newronaRepos/wiki/Deploying%E2%80%90lamda%E2%80%90by%E2%80%90using%E2%80%90serverless)
+[Deploying-lamda-serverless](https://github.com/amresh087/newronaRepos/wiki/Deploying%E2%80%90lamda%E2%80%90by%E2%80%90using%E2%80%90serverless)
 
 ## Deploying first function with serverless
 
