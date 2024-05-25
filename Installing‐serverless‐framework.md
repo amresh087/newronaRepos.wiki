@@ -180,3 +180,9 @@ But if you want to deploy only function then we can use
      sls remove
 
 ## Aws Lamda Deep Dive
+
+By using serverless we can create any type of project like maven java project, node js project, kolin project etc.
+
+    sls create --help
+
+    sls create --template <choose the template name>  --path <project name>
