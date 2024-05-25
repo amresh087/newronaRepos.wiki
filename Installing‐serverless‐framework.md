@@ -214,4 +214,7 @@ let create python project you can create any project after that we need to add c
 
 <img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/40821b40-f926-4fcf-a83a-75822a598b98">
 
+Now we need add some property in serverless.yml
+
+
 
