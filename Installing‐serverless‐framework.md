@@ -150,6 +150,11 @@ what function name is configure in serverless yml same name can use as file name
 
 <img width="399" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/1d9b8227-45c9-4734-afad-db57ecd7fb2e">
 
+Now refresh aws lamda then it will show update code
+
+<img width="600" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/8918ee0b-8c46-432a-8d77-194bb9047df0">
+
+
 
 
  
