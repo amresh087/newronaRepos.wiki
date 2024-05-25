@@ -178,3 +178,5 @@ But if you want to deploy only function then we can use
 ## Removing the Function Completely
 
      sls remove
+
+## Aws Lamda Deep Dive
