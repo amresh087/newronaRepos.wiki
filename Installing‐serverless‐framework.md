@@ -4,20 +4,6 @@
 [Deploying-lamda-serverless](https://github.com/amresh087/newronaRepos/wiki/Deploying%E2%80%90lamda%E2%80%90by%E2%80%90using%E2%80%90serverless)
 
 
-## Test lamda function on aws
-
-Click on the test button --->>
-
-<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/cfb13956-0db4-45f3-b18e-da251ad23cfd">
-
-Now you need to click on deploy button  -->>
-
-<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/9f8dcc0e-5a9b-4062-8e93-8d85b64cef37">
-
-Now click on the test button then it will run
-
-<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/6c571a66-0da5-4157-ba6a-ea260854793e">
-
 
 ## Now we can open this project in vs code and we can open PowerShell if you want to perform Linux command like ls, pwd etc.
 
