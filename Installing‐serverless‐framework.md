@@ -195,4 +195,8 @@ By using serverless we can create any type of project like maven java project, n
 1. Resource
 1. Service
 
+<img width="521" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/42642cbd-d262-4d10-a1bb-d15734d2e183">
+
+<img width="403" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/02b8f8fb-591e-4692-8de7-23cf094b3877">
+
 
