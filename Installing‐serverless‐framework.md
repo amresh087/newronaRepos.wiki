@@ -186,3 +186,13 @@ By using serverless we can create any type of project like maven java project, n
     sls create --help
 
     sls create --template <choose the template name>  --path <project name>
+
+
+## AWS Lambda and Serverless Framework Core Concepts
+
+1. Function
+1. Event
+1. Resource
+1. Service
+
+
