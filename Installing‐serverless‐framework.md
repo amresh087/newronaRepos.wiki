@@ -146,6 +146,12 @@ what function name is configure in serverless yml same name can use as file name
     };
          
 
+## Re-deploy then run sls deploy in cmd
+
+<img width="399" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/1d9b8227-45c9-4734-afad-db57ecd7fb2e">
+
+
+
  
   
  
