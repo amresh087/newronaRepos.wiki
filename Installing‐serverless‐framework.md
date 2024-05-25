@@ -170,5 +170,7 @@ But if you want to deploy only function then we can use
    sls invoke -f <function name>
 
    sls invoke -f myfunction
+
+    sls invoke -f myfunction  --log
   
  
