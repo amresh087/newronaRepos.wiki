@@ -165,7 +165,7 @@ But if you want to deploy only function then we can use
      sls deploy function -f myfunction
 
  
- ## Fetching the Function Logs from the CLI
+ ## Fetching the Function Logs from the CLI or invoke
 
    sls invoke -f <function name>
 
