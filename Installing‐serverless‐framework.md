@@ -97,6 +97,11 @@ Now you need to click on deploy button  -->>
 
 <img width="590" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/9f8dcc0e-5a9b-4062-8e93-8d85b64cef37">
 
+Now click on the test button then it will run
+
+<img width="836" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/6c571a66-0da5-4157-ba6a-ea260854793e">
+
+
 ## Now we can open this project in vs code and we can open PowerShell if you want to perform Linux command like ls, pwd etc.
 
 <img width="371" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/0ad74c8f-5e9c-4d6b-8556-c02268c5e94d">
