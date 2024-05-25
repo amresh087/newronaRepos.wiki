@@ -174,3 +174,6 @@ But if you want to deploy only function then we can use
     sls invoke -f myfunction  --log
   
  Now you can see Cloudwatch log when click on monitor section
+
+## Removing the Function Completely
+
