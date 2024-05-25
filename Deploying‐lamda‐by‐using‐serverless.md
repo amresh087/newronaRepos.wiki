@@ -46,3 +46,20 @@ Now aws lamda function is deployed successfully
 <img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/f2f9bb5d-40a5-4d21-9110-ccfdbafc910d">
 
 <img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c90cf49b-6895-496b-8f28-ead1316aef6a">
+
+
+
+## Test lamda function on aws
+
+Click on the test button --->>
+
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/cfb13956-0db4-45f3-b18e-da251ad23cfd">
+
+Now you need to click on deploy button  -->>
+
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/9f8dcc0e-5a9b-4062-8e93-8d85b64cef37">
+
+Now click on the test button then it will run
+
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/6c571a66-0da5-4157-ba6a-ea260854793e">
+
