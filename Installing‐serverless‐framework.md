@@ -85,6 +85,9 @@ Now aws lamda function is deployed successfully
 
 <img width="847" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/f2f9bb5d-40a5-4d21-9110-ccfdbafc910d">
 
+<img width="417" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c90cf49b-6895-496b-8f28-ead1316aef6a">
+
+
 
 ## Now we can open this project in vs code and we can open PowerShell if you want to perform Linux command like ls, pwd etc.
 
