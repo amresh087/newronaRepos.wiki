@@ -211,19 +211,18 @@ let create python project you can create any project after that we need to add c
 
 <img width="662" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/8090e585-2b48-4020-870b-b4735a5a90eb">
  
-
-    # Welcome to Serverless!
-    #
-    # This file is the main config file for your service.
-    # It's very minimal at this point and uses default values.
-    # You can always add more config options for more control.
-    # We've included some commented out config examples here.
-    # Just uncomment any of them to get that config option.
-    #
-    # For full config options, check the docs:
-    #    docs.serverless.com
-    #
-    # Happy Coding!
+   # Welcome to Serverless!
+   #
+   # This file is the main config file for your service.
+   # It's very minimal at this point and uses default values.
+   # You can always add more config options for more control.
+   # We've included some commented out config examples here.
+   # Just uncomment any of them to get that config option.
+   #
+   # For full config options, check the docs:
+   #    docs.serverless.com
+   #
+   # Happy Coding!
 
    service: my-aws-python3-demo
    # app and org for use with dashboard.serverless.com
@@ -326,10 +325,4 @@ let create python project you can create any project after that we need to add c
    #     NewOutput:
    #       Description: "Description for the output"
    #       Value: "Some output value"
-
-
-
-
-
-
 
