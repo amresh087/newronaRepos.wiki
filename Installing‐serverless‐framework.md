@@ -87,7 +87,15 @@ Now aws lamda function is deployed successfully
 
 <img width="417" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/c90cf49b-6895-496b-8f28-ead1316aef6a">
 
+## Test lamda function on aws
 
+Click on the test button --->>
+
+<img width="643" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/cfb13956-0db4-45f3-b18e-da251ad23cfd">
+
+Now you need to click on deploy button  -->>
+
+<img width="590" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/9f8dcc0e-5a9b-4062-8e93-8d85b64cef37">
 
 ## Now we can open this project in vs code and we can open PowerShell if you want to perform Linux command like ls, pwd etc.
 
