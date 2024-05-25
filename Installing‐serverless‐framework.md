@@ -94,6 +94,12 @@ if you want to open this project in vs code then type . code command in powershe
 
 <img width="454" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/d39cee8e-dedb-4464-8b4b-35684d78b147">
 
+In this project there are some below important files 
+
+1. .gitignore  : mean if you want to ignore some file or package then we need to in this file like below
+
+<img width="488" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/b33142e4-5de8-491d-92b1-2252b11c3103">
+
 
   
  
