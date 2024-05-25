@@ -237,6 +237,16 @@ Now we need add some property in serverless.yml
 
 Here we have defind there are two function called hello-short-timeout and hello-long-timeout but both are using same handler called handler.hello
 
+      import json
+      import time  
+      def hello(event, context):
+          print("hello world")
+          time.sleep(4)
+          return "another hello world"
+
+    
+
+
 
 
 
