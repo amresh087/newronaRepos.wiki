@@ -127,6 +127,25 @@ Here function name and handle is configure mean function is index
 what function name is configure in serverless yml same name can use as file name called index.js 
 
 <img width="548" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/4d74c0a1-7265-42a1-a016-25d99285240e">
+
+
+## Now let update some thing in code and deploy again 
+
+      module.exports.handler = async (event) => {
+        return {
+        statusCode: 200,
+         body: JSON.stringify(
+           {
+             message: 'Hello again Your function executed successfully!',
+            input: event,
+           },
+          null,
+          2
+        ),
+      };
+    };
+         
+
  
   
  
