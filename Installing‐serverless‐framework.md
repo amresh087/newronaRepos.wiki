@@ -217,22 +217,22 @@ let create python project you can create any project after that we need to add c
 Now we need add some property in serverless.yml
 
 
-   service: my-aws-python3-demo
-   frameworkVersion: '3'
+      service: my-aws-python3-demo
+      frameworkVersion: '3'
 
-   provider:
-     name: aws
-     runtime: python3.9
+      provider:
+        name: aws
+        runtime: python3.9
 
-   functions:
-     hello-short-timeout:
-       handler: handler.hello
-       timeout: 3
-       memorySize: 128
-     hello-long-timeout:
-       handler: handler.hello
-       timeout: 6
-       memorySize: 256    
+      functions:
+        hello-short-timeout:
+          handler: handler.hello
+          timeout: 3
+          memorySize: 128
+        hello-long-timeout:
+          handler: handler.hello
+          timeout: 6
+          memorySize: 256    
 
 
 
