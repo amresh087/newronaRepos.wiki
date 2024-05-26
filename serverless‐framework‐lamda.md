@@ -1,12 +1,12 @@
 
-[Installing serverless framework setup](https://github.com/amresh087/newronaRepos/wiki/setup%E2%80%90serverless%E2%80%90awscli%E2%80%90vscode)
+* [Installing serverless framework setup](https://github.com/amresh087/newronaRepos/wiki/setup%E2%80%90serverless%E2%80%90awscli%E2%80%90vscode)
 
-[Deploying-lamda-serverless](https://github.com/amresh087/newronaRepos/wiki/Deploying%E2%80%90lamda%E2%80%90by%E2%80%90using%E2%80%90serverless)
+* [Deploying-lamda-serverless](https://github.com/amresh087/newronaRepos/wiki/Deploying%E2%80%90lamda%E2%80%90by%E2%80%90using%E2%80%90serverless)
 
-[open-this-project-in-vs-code](https://github.com/amresh087/newronaRepos/wiki/open-this-project-in-vs-code)
+* [open-this-project-in-vs-code](https://github.com/amresh087/newronaRepos/wiki/open-this-project-in-vs-code)
 
-[Aws-Lamda-Deep-Dive](https://github.com/amresh087/newronaRepos/wiki/Aws-Lamda-Deep-Dive)
+* [Aws-Lamda-Deep-Dive](https://github.com/amresh087/newronaRepos/wiki/Aws-Lamda-Deep-Dive)
 
-[Functions-Timeout-and-Memory](https://github.com/amresh087/newronaRepos/wiki/Functions-Timeout-and-Memory)
+* [Functions-Timeout-and-Memory](https://github.com/amresh087/newronaRepos/wiki/Functions-Timeout-and-Memory)
 
-[IAM-Permissions-for-Lambda-Functions](https://github.com/amresh087/newronaRepos/wiki/IAM-Permissions-for-Lambda-Functions)
+* [IAM-Permissions-for-Lambda-Functions](https://github.com/amresh087/newronaRepos/wiki/IAM-Permissions-for-Lambda-Functions)
