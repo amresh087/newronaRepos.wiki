@@ -43,4 +43,8 @@ Now let test lambda function but it will throw exception because it is trying to
      f1c65f61-ad8b-44ed-94ff-e7786bf308da
 
 
+Now, we need to add iam role in serverless.yml file
+
+
+
 
