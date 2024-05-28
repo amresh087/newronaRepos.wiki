@@ -45,6 +45,51 @@ Now let test lambda function but it will throw exception because it is trying to
 
 Now, we need to add iam role in serverless.yml file
 
+       service: my-aws-python3-demo
+       # app and org for use with dashboard.serverless.com
+       #app: your-app-name
+       #org: your-org-name
+
+       # You can pin your service to only deploy with a specific Serverless version
+       # Check out our docs for more details
+       frameworkVersion: '3'
+
+       provider:
+         name: aws
+         runtime: python3.9
+
+       # you can overwrite defaults here
+         stage: dev
+         region: us-east-1
+
+       # you can add statements to the Lambda function's IAM Role here
+         iam:
+           role:
+             statements:
+               - Effect: "Allow"
+                 Action:
+                   - "lambda:*"
+                 Resource: 
+                   - "*"
+       # you can define service wide environment variables here
+       #  environment:
+       #    variable1: value1
+
+       # you can add packaging information here
+       #package:
+       #  patterns:
+       #    - '!exclude-me.py'
+       #    - '!exclude-me-dir/**'
+       #    - include-me.py
+       #    - include-me-dir/**
+
+       functions:
+         iam-example:
+           handler: handler.hello
+           timeout: 3
+           memorySize: 128  
+
+
 
 
 
