@@ -34,3 +34,16 @@
            handler: handler.hello
            timeout: 3
            memorySize: 128  
+
+
+## 
+
+       import json
+       import os
+ 
+       def hello(event, context):
+         return os.environ['FIRST_NAME']
+    
+     
+
+    
