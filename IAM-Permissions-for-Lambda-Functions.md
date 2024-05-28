@@ -1,5 +1,7 @@
 <img width="564" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/657276d3-b82c-4743-a2d7-6cc1f2a478dc">
 
+## Now, we need to fetch lambda details handler.py file
+
      import json
      import time  
      import boot3
@@ -10,7 +12,7 @@
            response=client.list_functions()
          return response
 
-Now let deploy it
+## Now let deploy it
 
       sls deploy
 
@@ -89,14 +91,5 @@ Now let test lambda function but it will throw exception because it is trying to
            timeout: 3
            memorySize: 128  
 
-## Now, we need to fetch lambda details handler.py file
 
-       import json
-       import time  
-       import boot3
 
-       client=boot3.client('lamda');
- 
-       def hello(event, context):
-           response=client.list_functions()
-           return response
