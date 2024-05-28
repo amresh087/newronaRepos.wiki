@@ -46,4 +46,7 @@
     
      
 
-    
+    ## Same like in vpc we can deploy
+
+<img width="436" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/ffc54c1a-3efb-4d19-9cae-1a66e58599b9">
+  
