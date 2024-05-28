@@ -12,3 +12,5 @@
 * [IAM-Permissions-for-Lambda-Functions](https://github.com/amresh087/newronaRepos/wiki/IAM-Permissions-for-Lambda-Functions)
 
 * [Environment Variables in AWS Lambda](https://github.com/amresh087/newronaRepos/wiki/Environment-Variables-in-AWS-Lambda)
+
+* [AWS SAM CLI Setup](https://github.com/amresh087/newronaRepos/wiki/AWS-SAM-CLI-Setup)
