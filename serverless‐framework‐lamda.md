@@ -10,3 +10,5 @@
 * [Functions-Timeout-and-Memory](https://github.com/amresh087/newronaRepos/wiki/Functions-Timeout-and-Memory)
 
 * [IAM-Permissions-for-Lambda-Functions](https://github.com/amresh087/newronaRepos/wiki/IAM-Permissions-for-Lambda-Functions)
+
+* [Environment Variables in AWS Lambda](https://github.com/amresh087/newronaRepos/wiki/Environment-Variables-in-AWS-Lambda)
