@@ -6,9 +6,16 @@
 
 install vs code
 
-Step 2
+## Step 2
 
 After installation of vs code we need to install plugin go in extension section
 
 <img width="604" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/5092f7a3-d615-4ca0-91e8-7d56179dff98">
 
+## Step 3
+
+Login aws console open IAM select USER then generate secret key if not present in your system
+
+## Step 4
+
+Open VS code then press cntlr + shift + p
