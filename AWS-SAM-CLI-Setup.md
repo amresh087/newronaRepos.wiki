@@ -1,1 +1,14 @@
+
+
 <img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/7694fa3d-08ff-4b86-bec7-7ae61906aade">
+ 
+## Step 1
+
+install vs code
+
+Step 2
+
+After installation of vs code we need to install plugin go in extension section
+
+<img width="604" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/5092f7a3-d615-4ca0-91e8-7d56179dff98">
+
