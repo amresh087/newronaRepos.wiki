@@ -27,7 +27,7 @@ Open VS code then press cntlr + shift + p
 
 Now profile is created
 
-<img width="547" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/4376d2bc-af28-4d7f-bda9-11a81a0f7f21">
+<img width="622" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/4376d2bc-af28-4d7f-bda9-11a81a0f7f21">
 
 
 
