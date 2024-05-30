@@ -19,3 +19,18 @@ Login aws console open IAM select USER then generate secret key if not present i
 ## Step 4
 
 Open VS code then press cntlr + shift + p
+
+### search aws profile then coming option  create aws new profile
+
+### --->  enter profile name like serverless-admin that is created in IAM user in aws 
+### -->then enter access  key --->enter secret key
+
+Now profile is created
+
+
+
+
+
+
+
+
