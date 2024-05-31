@@ -15,4 +15,4 @@
 
 * [AWS SAM CLI Setup](https://github.com/amresh087/newronaRepos/wiki/AWS-SAM-CLI-Setup)
 
-* [Real Time Example upload image then covert it on Thumnel]()
+* [Real Time Example upload image convert into Thumnel](https://github.com/amresh087/newronaRepos/wiki/Real%E2%80%90Time%E2%80%90Example%E2%80%90upload%E2%80%90image%E2%80%90convert%E2%80%90Thumnel)
