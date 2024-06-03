@@ -51,6 +51,8 @@ SO, Now we need to add dependency in servrless.yml weneed to follow (https://www
                  - python3.9
 
 
+Now,we need to create requirements.txt and added layer name like below
 
+         numpy==1.21.0
 
 
