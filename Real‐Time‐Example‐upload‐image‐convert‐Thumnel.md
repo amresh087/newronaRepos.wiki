@@ -61,3 +61,5 @@ Now,we need to create requirements.txt and added layer name like below
 ### AWC CLI approach: we need  to use aws cli then create dependency
 
  
+<img width="503" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/7b499bed-061f-42ff-ad4c-5be220241624">
+
