@@ -56,3 +56,8 @@ Now,we need to create requirements.txt and added layer name like below
          numpy==1.21.0
 
 
+## Note: Here we are using dockerizePip: true  mean local docker will running stage otherwise it will not work
+
+## AWC CLI approach: we need  to use aws cli then create dependency
+
+ 
