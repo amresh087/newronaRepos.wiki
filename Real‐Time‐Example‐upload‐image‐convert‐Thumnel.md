@@ -58,6 +58,66 @@ Now,we need to create requirements.txt and added layer name like below
 
 ### Note: Here we are using dockerizePip: true  mean local docker will running stage otherwise it will not work
 
+
+# Without docker deployment
+
+
+### serverless.yml
+
+
+        service: final-python-thumnail
+        frameworkVersion: '3'
+        provider:
+          name: aws
+          runtime: python3.9
+          region: us-east-1
+          profile: serverless-admin
+          stage: dev
+          timeout: 10
+          memorySize: 128
+          environment:
+            THUMBNAIL_SIZE: 128
+            REGION_NAME: ${self:provider.region}
+
+          iam:
+            role:
+              statements:
+                - Effect: 'Allow'
+                  Resource: '*'
+                  Action: 's3:*'
+
+        functions:
+          s3_thumbnail_genrator:
+            handler: handler.s3_thumbnail_genrator
+            layers:
+              - { Ref: MyLayerLambdaLayer } 
+
+        layers:
+          MyLayer:
+            path: layer
+            compatibleRuntimes:
+              - python3.9
+
+        #plugins:
+        #  - serverless-python-requirements
+        #custom:
+        #  pythonRequirements:
+        #    dockerizePip: true
+        #    layer:
+        #      name: python-numpy
+        #      description: "Layer which contains numpy library"
+        #      compatibleRuntimes:
+        #        - python3.9
+
+
+ 
+        pip install requests -t layer/python
+
+        pip install "boto3==1.20.1"  -t layer/python
+
+        
+
+
 ### AWC CLI approach: we need  to use aws cli then create dependency
 
  
