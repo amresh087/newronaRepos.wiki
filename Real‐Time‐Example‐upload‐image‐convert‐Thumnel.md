@@ -8,9 +8,6 @@ So, in serverless framework then first generate dependeny
 
 When you run above command then it will generate all dependency in package.json and lock-package.json
 
-SO, Now we need to add dependency in servrless.yml 
-     
-
-
+SO, Now we need to add dependency in servrless.yml weneed to follow (https://www.serverless.com/plugins/serverless-python-requirements) 
 
 
