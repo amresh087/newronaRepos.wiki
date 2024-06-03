@@ -110,6 +110,7 @@ Now,we need to create requirements.txt and added layer name like below
         #        - python3.9
 
 
+## Now, we need to install dependency in our folder 
  
         pip install requests -t layer/python
 
