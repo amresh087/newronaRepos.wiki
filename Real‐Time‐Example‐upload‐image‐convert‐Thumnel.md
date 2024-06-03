@@ -113,10 +113,8 @@ Now,we need to create requirements.txt and added layer name like below
 ## Now, we need to install dependency in our folder 
  
         pip install requests -t layer/python
-
         pip install "boto3==1.20.1"  -t layer/python
-
-        
+        pip install "pillow==10.3.0"  -t layer/python
 
 
 ### AWC CLI approach: we need  to use aws cli then create dependency
