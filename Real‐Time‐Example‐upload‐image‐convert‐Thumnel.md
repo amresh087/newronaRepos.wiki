@@ -63,3 +63,14 @@ Now,we need to create requirements.txt and added layer name like below
  
 <img width="503" alt="image" src="https://github.com/amresh087/newronaRepos/assets/14867564/7b499bed-061f-42ff-ad4c-5be220241624">
 
+        pip install -t .  
+
+Now, we need to compress all files in zip 
+
+Now we need to run below command
+
+         aws lambda create-function --function-name final-python-thumnail-dev-s3_thumbnail_genrator  --zip-file fileb://final-python-thumnail.zip --handler s3_thumbnail_genrator.handler.s3_thumbnail_genrator  --runtime python3.9  --role arn:aws:iam::699782546312:role/final-python-thumnail-dev-us-east-1-lambdaRole
+
+
+
+
