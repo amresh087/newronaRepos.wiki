@@ -11,3 +11,46 @@ When you run above command then it will generate all dependency in package.json 
 SO, Now we need to add dependency in servrless.yml weneed to follow (https://www.serverless.com/plugins/serverless-python-requirements) 
 
 
+
+         service: final-python-thumnail
+
+         frameworkVersion: '3'
+
+         provider:
+           name: aws
+           runtime: python3.9
+           region: us-east-1
+           profile: serverless-admin
+           stage: dev
+           timeout: 10
+           memorySize: 128
+           environment:
+             THUMBNAIL_SIZE: 128
+             REGION_NAME: ${self:provider.region}
+
+           iam:
+             role:
+               statements:
+                 - Effect: 'Allow'
+                   Resource: '*'
+                   Action: 's3:*'
+
+         functions:
+           s3_thumbnail_genrator:
+             handler: handler.s3_thumbnail_genrator
+
+         plugins:
+           - serverless-python-requirements
+         custom:
+           pythonRequirements:
+             dockerizePip: true
+             layer:
+               name: python-numpy
+               description: "Layer which contains numpy library"
+               compatibleRuntimes:
+                 - python3.9
+
+
+
+
+
