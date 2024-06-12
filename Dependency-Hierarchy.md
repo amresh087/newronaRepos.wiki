@@ -2,7 +2,7 @@
     Injectors in Angular have rules that can be leveraged to achieve the desired visibility of injectables in your applications. By understanding these rules, you can determine in which NgModule, Component, or Directive you should declare a provider.
 
     #### Angular has two injector hierarchies:
-    ![Screenshot](/images/injector%20hierarchies.png)
+  
 
     #### Module injector 
     When angular starts, it creates a root injector where the services will be registered, these are provided via injectable annotation. All services provided in the `ng-model` property are called providers (if those modules are not lazy-loaded).
@@ -15,7 +15,6 @@
     #### NullInjector()
     At the very top, the next parent injector in the hierarchy is the `NullInjector()`.The responsibility of this injector is to throw the error if something tries to find dependencies there, unless you've used `@Optional()` because ultimately, everything ends at the `NullInjector()` and it returns an error or, in the case of `@Optional()`, `null`.
 
-    ![Screenshot](images/hierarchy%20diagram.png)
 
 
     #### ElementInjector
