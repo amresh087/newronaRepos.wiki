@@ -7,5 +7,5 @@ Based on controllers concept                   |          This is a component ba
 No support for mobile platforms                |          Fully supports mobile platforms
 Difficult to build SEO friendly application    |           Ease to build SEO friendly applications
 
-<
+
 
