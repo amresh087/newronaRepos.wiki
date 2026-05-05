@@ -1,5 +1,61 @@
-=================Observer design Pattern=======================================
+# Example 1
 
+## 🧩 Simple Real-Life Example
+
+Think of YouTube 🔔 subscription
+
+You subscribe to a channel
+
+When the creator uploads video → you get notification
+
+
+
+      interface Observer {
+        void update(String message);
+      }
+
+
+      class User implements Observer {
+          public void update(String message) {
+              System.out.println("Received: " + message);
+          }
+      }
+
+
+
+      class Channel {
+          List<Observer> users = new ArrayList<>();
+
+          void subscribe(Observer o) {
+              users.add(o);
+          }
+
+          void notifyAllUsers(String msg) {
+              for (Observer o : users) {
+                  o.update(msg);
+              }
+          }
+      }
+
+
+
+      Channel channel = new Channel();
+
+      Observer u1 = new User();
+      channel.subscribe(u1);
+
+      channel.notifyAllUsers("New Video Uploaded!");
+
+
+
+
+
+
+
+
+
+=================Observer design Pattern=======================================
+# Example 2
 
 
 
