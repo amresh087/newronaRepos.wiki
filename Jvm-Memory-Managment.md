@@ -107,11 +107,36 @@ So that these diff type of GC can act upon these young and old generation based 
 
 Let see diff type of Garbage Collector and how do help these young and old generation to clean up jvm memory space. 
 
+## 1. Serial Garbage Collector
 
-
-**1. Serial GC -->**  These serial Gc can be useful when we are mark and delete the object simply in young generation and old generation. These serial GC is useful in the client machine such as simple standalone application with smaller cpu.
+**Serial GC -->**  These serial Gc can be useful when we are mark and delete the object simply in young generation and old generation. These serial GC is useful in the client machine such as simple standalone application with smaller cpu.
 
 For example our laptop. It is good for small application with low memory. Because it is just directly to identify object and delete from heap. So this is not a solution for large application. 
+
+Simple Idea
+
+Single thread performs GC.
+
+        1 Thread → Mark → Delete → Compact
+
+Best For
+* Small applications
+* Standalone systems
+* Low CPU machines
+
+Example:
+
+* Personal laptop applications
+* Problem
+
+Entire application pauses.
+
+Not good for enterprise applications.
+
+JVM Option
+          -XX:+UseSerialGC
+
+
 
 
 **2. Parallel GC-->** Parallel gc are same as serial gc. However they they can response n number of thread for the young generation. The parallel gc is also called Throughput collector. Parallel GC uses single thread for Old Generation garbage collection.
