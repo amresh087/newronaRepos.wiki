@@ -188,9 +188,52 @@ Best For
           The concept is same as parallel gc except that it uses multiple threads for both Young Generation and Old Generation 
           garbage collection.
 
-**4. Concurrent Mark Sweep -->**  CMS Collector is also referred as concurrent low pause collector. It does the garbage collection for Old generation. CMS collector tries to minimize the pauses due to garbage collection by doing most of the garbage collection work concurrently with the application threads.
+## 4. CMS Garbage Collector (Deprecated)
 
-CMS collector on young generation uses the same algorithm as that of the parallel collector. This garbage collector is suitable for responsive applications where we can’t afford longer pause times
+ CMS = Concurrent Mark Sweep
+
+         Concurrent Mark Sweep --> CMS Collector is also referred as concurrent low pause collector. It does the garbage collection
+         for Old generation. CMS collector tries to minimize the pauses due to garbage collection by doing most of the garbage 
+         collection work concurrently with the application threads.
+
+         CMS collector on young generation uses the same algorithm as that of the parallel collector. This garbage collector is 
+         suitable for responsive applications where we can’t afford longer pause times
+
+Goal
+
+Reduce application pause time.
+
+Internal Working
+
+### Phase 1 — Mark
+
+       Find live objects
+
+### Phase 2 — Concurrent Mark
+
+       Runs with application thread
+
+### Phase 3 — Sweep
+
+       Remove unused objects
+
+GC works while application is running
+
+JVM Option
+
+       -XX:+UseConcMarkSweepGC
+
+Advantage
+
+Low pause time
+
+Problems
+
+* Memory fragmentation
+* Complex
+* Deprecated in Java 9+
+
+
 
 **5. G1 Garbage Collector -->** The Garbage First or G1 garbage collector is available from Java 7. The G1 collector is a parallel, concurrent, and incrementally compacting low-pause garbage collector.
 
