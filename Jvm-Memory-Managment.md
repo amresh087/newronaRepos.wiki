@@ -111,7 +111,6 @@ Let see diff type of Garbage Collector and how do help these young and old gener
 
 **Serial GC -->**  These serial Gc can be useful when we are mark and delete the object simply in young generation and old generation. These serial GC is useful in the client machine such as simple standalone application with smaller cpu.
 
-For example our laptop. It is good for small application with low memory. Because it is just directly to identify object and delete from heap. So this is not a solution for large application. 
 
 Simple Idea
 
