@@ -109,7 +109,8 @@ Let see diff type of Garbage Collector and how do help these young and old gener
 
 ## 1. Serial Garbage Collector
 
-**Serial GC -->**  These serial Gc can be useful when we are mark and delete the object simply in young generation and old generation. These serial GC is useful in the client machine such as simple standalone application with smaller cpu.
+            Serial GC --> These serial Gc can be useful when we are mark and delete the object simply in young generation 
+            and old generation. These serial GC is useful in the client machine such as simple standalone application with smaller cpu.
 
 
 Simple Idea
@@ -133,6 +134,7 @@ Entire application pauses.
 Not good for enterprise applications.
 
 JVM Option
+
           -XX:+UseSerialGC
 
 
