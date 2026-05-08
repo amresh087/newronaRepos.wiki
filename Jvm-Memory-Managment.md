@@ -115,7 +115,8 @@ Let see diff type of Garbage Collector and how do help these young and old gener
 
 Simple Idea
 
-Single thread performs GC.
+One thread performs all garbage collection work.
+
 
         1 Thread → Mark → Delete → Compact
 
@@ -137,8 +138,18 @@ JVM Option
 
           -XX:+UseSerialGC
 
+### Internal Working
 
+* Uses single thread
+* Stops entire application (Stop-The-World)
+* Cleans Young and Old generation
 
+### Best For
+Small applications
+Low-memory systems
+
+### Problem
+Slow for large enterprise applications
 
 **2. Parallel GC-->** Parallel gc are same as serial gc. However they they can response n number of thread for the young generation. The parallel gc is also called Throughput collector. Parallel GC uses single thread for Old Generation garbage collection.
 
