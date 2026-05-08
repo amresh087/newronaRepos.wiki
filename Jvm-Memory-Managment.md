@@ -151,9 +151,37 @@ Low-memory systems
 ### Problem
 Slow for large enterprise applications
 
-**2. Parallel GC-->** Parallel gc are same as serial gc. However they they can response n number of thread for the young generation. The parallel gc is also called Throughput collector. Parallel GC uses single thread for Old Generation garbage collection.
 
-For young gen use n thread and old gen 1 thread because there are less chances for the old gen to get GC that why only one thread in old gen. 
+
+## 2. Parallel Garbage Collector
+
+           Parallel GC--> Parallel gc are same as serial gc. However they they can response n number of thread for the young generation.
+           The parallel gc is also called Throughput collector. Parallel GC uses single thread for Old Generation garbage collection.
+
+           For young gen use n thread and old gen 1 thread because there are less chances for the old gen to get GC that 
+           why only one thread in old gen. 
+
+Simple Idea
+
+Multiple threads clean memory together.
+
+        Multiple GC Threads → Faster Cleanup
+
+Internal Working
+  * Uses multiple threads
+  * Still Stop-The-World
+  * Faster than Serial GC
+
+JVM Option
+
+      -XX:+UseParallelGC
+
+Best For
+
+* Multi-core CPUs
+* High throughput applications
+
+
 
 **3. Parallel Old GC-->** The concept is same as parallel gc except that it uses multiple threads for both Young Generation and Old Generation garbage collection.
 
