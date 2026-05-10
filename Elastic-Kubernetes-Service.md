@@ -255,5 +255,5 @@ File: pvc.yaml
       kubectl get ingress -n banking-app
 ### Describe Pod
       kubectl describe pod <pod-name> -n banking-app
-Check Logs
+### Check Logs
       kubectl logs <pod-name> -n banking-app
