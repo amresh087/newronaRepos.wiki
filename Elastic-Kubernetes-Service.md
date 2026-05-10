@@ -257,3 +257,22 @@ File: pvc.yaml
       kubectl describe pod <pod-name> -n banking-app
 ### Check Logs
       kubectl logs <pod-name> -n banking-app
+
+
+## 11. Internal Working Flow
+
+          Developer Push Docker Image
+                    ↓
+          Amazon ECR
+                    ↓
+          Kubernetes Deployment YAML
+                    ↓
+          EKS Scheduler
+                    ↓
+          Worker Node Selected
+                    ↓
+          Pod Created
+                    ↓
+          Service Exposes Application
+                    ↓
+          Ingress/ALB Exposes Public URL
