@@ -116,7 +116,7 @@ File: service.yaml
            targetPort: 8080
 
 
-##4. Ingress YAML
+## 4. Ingress YAML
 
 File: ingress.yaml
 
