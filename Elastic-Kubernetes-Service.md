@@ -243,3 +243,17 @@ File: pvc.yaml
      kubectl apply -f service.yaml
      kubectl apply -f ingress.yaml
      kubectl apply -f hpa.yaml
+
+
+## 10. Verification Commands
+
+### Check Pods
+      kubectl get pods -n banking-app
+### Check Services
+     kubectl get svc -n banking-app
+### Check Ingress
+      kubectl get ingress -n banking-app
+### Describe Pod
+      kubectl describe pod <pod-name> -n banking-app
+Check Logs
+      kubectl logs <pod-name> -n banking-app
