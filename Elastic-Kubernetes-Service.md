@@ -304,14 +304,14 @@ Provides stable networking for pods.
 
 Exposes APIs externally and routes traffic.
 
-## Why HPA?
+### Why HPA?
 
 Automatically scales pods based on CPU/memory.
 
-## Why ConfigMap?
+### Why ConfigMap?
 
 Stores external configuration.
 
-## Why Secret?
+### Why Secret?
 
 Stores sensitive data securely.
