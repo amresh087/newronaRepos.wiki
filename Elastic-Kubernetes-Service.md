@@ -1,1 +1,92 @@
 Elastic Kubernetes Service [Answer](https://k21academy.com/docker-kubernetes/amazon-eks-kubernetes-on-aws/)
+
+
+
+# Spring Boot Docker Application Deployment on AWS EKS
+
+This guide contains all important Kubernetes YAML files required to deploy a Spring Boot Docker application into Amazon EKS.
+
+## Assumptions:
+
+* Docker image already created
+* Docker image pushed to ECR
+* EKS cluster already created
+
+Example Docker Image:
+
+     123456789.dkr.ecr.ap-south-1.amazonaws.com/payment-service:latest
+
+1. Namespace YAML
+
+File: namespace.yaml
+
+     apiVersion: v1
+     kind: Namespace
+     metadata:
+       name: banking-app
+
+2. Deployment YAML
+
+File: deployment.yaml
+
+
+     apiVersion: apps/v1
+     kind: Deployment
+     metadata:
+       name: payment-service
+       namespace: banking-app
+       labels:
+         app: payment-service
+
+     spec:
+       replicas: 3
+
+       selector:
+         matchLabels:
+           app: payment-service
+
+       template:
+         metadata:
+           labels:
+             app: payment-service
+
+         spec:
+           containers:
+             - name: payment-service
+               image: 123456789.dkr.ecr.ap-south-1.amazonaws.com/payment-service:latest
+
+               ports:
+                 - containerPort: 8080
+
+               resources:
+                 requests:
+                   memory: "512Mi"
+                   cpu: "250m"
+
+                 limits:
+                   memory: "1Gi"
+                   cpu: "500m"
+
+               env:
+                 - name: SPRING_PROFILES_ACTIVE
+                   value: prod
+
+                 - name: DB_HOST
+                   value: postgres-service
+
+                 - name: DB_PORT
+                   value: "5432"
+
+               livenessProbe:
+                 httpGet:
+                   path: /actuator/health
+                   port: 8080
+                 initialDelaySeconds: 30
+                 periodSeconds: 10
+
+               readinessProbe:
+                 httpGet:
+                   path: /actuator/health
+                   port: 8080
+                 initialDelaySeconds: 15
+                 periodSeconds: 5
