@@ -1,1 +1,1 @@
-* AWS CloudWatch [Answer](https://www.tpoint.com/aws-cloudwatch-ec2)
+* AWS CloudWatch [Answer](https://www.tpointtech.com/aws-cloudwatch-ec2)
