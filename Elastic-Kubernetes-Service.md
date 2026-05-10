@@ -114,3 +114,33 @@ File: service.yaml
          - protocol: TCP
            port: 80
            targetPort: 8080
+
+
+##4. Ingress YAML
+
+File: ingress.yaml
+
+
+
+     apiVersion: networking.k8s.io/v1
+     kind: Ingress
+     metadata:
+       name: payment-ingress
+       namespace: banking-app
+
+       annotations:
+         kubernetes.io/ingress.class: alb
+         alb.ingress.kubernetes.io/scheme: internet-facing
+         alb.ingress.kubernetes.io/target-type: ip
+
+     spec:
+       rules:
+         - http:
+             paths:
+               - path: /payment
+                 pathType: Prefix
+                 backend:
+                   service:
+                     name: payment-service
+                     port:
+                       number: 80
