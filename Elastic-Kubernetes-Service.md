@@ -276,3 +276,42 @@ File: pvc.yaml
           Service Exposes Application
                     ↓
           Ingress/ALB Exposes Public URL
+
+
+## 12. Real Enterprise Architecture
+
+          Client
+             ↓
+          ALB Ingress
+             ↓
+          Kubernetes Service
+             ↓
+          Spring Boot Pods
+             ↓
+          PostgreSQL / Redis / Kafka
+
+## 13. Important Interview Points
+
+### Why Deployment?
+
+Deployment maintains desired pod replicas and supports rolling updates.
+
+### Why Service?
+
+Provides stable networking for pods.
+
+### Why Ingress?
+
+Exposes APIs externally and routes traffic.
+
+## Why HPA?
+
+Automatically scales pods based on CPU/memory.
+
+## Why ConfigMap?
+
+Stores external configuration.
+
+## Why Secret?
+
+Stores sensitive data securely.
