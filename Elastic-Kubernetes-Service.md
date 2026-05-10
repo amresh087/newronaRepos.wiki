@@ -16,7 +16,7 @@ Example Docker Image:
 
      123456789.dkr.ecr.ap-south-1.amazonaws.com/payment-service:latest
 
-1. Namespace YAML
+## 1. Namespace YAML
 
 File: namespace.yaml
 
@@ -25,7 +25,7 @@ File: namespace.yaml
      metadata:
        name: banking-app
 
-2. Deployment YAML
+## 2. Deployment YAML
 
 File: deployment.yaml
 
@@ -90,3 +90,27 @@ File: deployment.yaml
                    port: 8080
                  initialDelaySeconds: 15
                  periodSeconds: 5
+
+
+## 3. Service YAML
+
+File: service.yaml
+
+
+
+     apiVersion: v1
+     kind: Service
+     metadata:
+       name: payment-service
+       namespace: banking-app
+
+     spec:
+       type: ClusterIP
+
+       selector:
+         app: payment-service
+
+       ports:
+         - protocol: TCP
+           port: 80
+           targetPort: 8080
