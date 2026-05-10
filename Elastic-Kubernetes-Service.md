@@ -228,3 +228,9 @@ File: pvc.yaml
        resources:
          requests:
            storage: 5Gi
+
+
+## 9. Deployment Commands
+Create Namespace
+
+     kubectl apply -f namespace.yaml
