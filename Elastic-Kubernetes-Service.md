@@ -144,3 +144,40 @@ File: ingress.yaml
                      name: payment-service
                      port:
                        number: 80
+
+
+
+## 5. ConfigMap YAML
+
+File: configmap.yaml
+
+
+     apiVersion: v1
+     kind: ConfigMap
+     metadata:
+       name: payment-config
+       namespace: banking-app
+
+     data:
+       application.properties: |
+         server.port=8080
+         spring.datasource.url=jdbc:postgresql://postgres-service:5432/paymentdb
+         spring.jpa.hibernate.ddl-auto=update
+
+
+## 6. Secret YAML
+
+File: secret.yaml
+
+
+     apiVersion: v1
+     kind: Secret
+     metadata:
+       name: payment-secret
+       namespace: banking-app
+
+     type: Opaque
+
+     data:
+       DB_USERNAME: cG9zdGdyZXM=
+       DB_PASSWORD: cGFzc3dvcmQ=
