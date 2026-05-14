@@ -187,6 +187,78 @@ Explanation:
 * Send logs to CloudWatch
 
 
+### 7. ecr.tf
+          resource "aws_ecr_repository" "repo" {
+            name = "springboot-repo"
+          }
+
+Explanation:
+
+* Docker image storage
+
+
+### 8. ecs-cluster.tf
+
+          resource "aws_ecs_cluster" "main" {
+            name = "springboot-cluster"
+          }
+
+Explanation:
+
+* ECS cluster creation
+
+### 9. cloudwatch.tf
+
+          resource "aws_cloudwatch_log_group" "logs" {
+            name = "/ecs/springboot-app"
+          }
+
+Explanation:
+
+* Stores application logs
+
+### 10. task-definition.tf
+
+          resource "aws_ecs_task_definition" "app" {
+            family                   = "springboot-task"
+            network_mode             = "awsvpc"
+            requires_compatibilities = ["FARGATE"]
+            cpu                      = 512
+            memory                   = 1024
+            execution_role_arn       = aws_iam_role.ecs_task_execution_role.arn
+
+            container_definitions = jsonencode([
+              {
+                name      = "springboot-container"
+                image     = "${aws_ecr_repository.repo.repository_url}:latest"
+                essential = true
+
+                portMappings = [
+                  {
+                    containerPort = 8080
+                    hostPort      = 8080
+                  }
+                ]
+
+                logConfiguration = {
+                  logDriver = "awslogs"
+                  options = {
+                    awslogs-group         = aws_cloudwatch_log_group.logs.name
+                    awslogs-region        = "ap-south-1"
+                    awslogs-stream-prefix = "ecs"
+                  }
+                }
+              }
+            ])
+          }
+
+Explanation:
+
+* Defines Docker container
+* CPU + memory
+* CloudWatch logging
+
+
 
 
 
