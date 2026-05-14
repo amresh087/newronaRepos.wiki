@@ -6,12 +6,22 @@
 
 ### 1. Dockerfile
 
+File name : app/Dockerfile
+
           FROM eclipse-temurin:17
           COPY target/loan-service.jar app.jar
           ENTRYPOINT ["java","-jar","app.jar"]
 
+Explanation:
+
+* Uses Java 17
+* Copies Spring Boot jar
+* Runs app on port 8080
+
 
 ### 2. application.yml
+
+File name : app/Dockerfile
 
           server:
             port: 8080
@@ -28,33 +38,86 @@
                 exposure:
                   include: health
 
-### 3. ECS Task Definition
 
-          {
-            "family": "loan-service",
+### 2. provider.tf
 
-            "containerDefinitions": [
-              {
-                "name": "loan-container",
-
-                "image":
-                "123456.dkr.ecr.us-east-1.amazonaws.com/loan-service",
-
-                "cpu": 512,
-                "memory": 1024,
-
-                "portMappings": [
-                  {
-                    "containerPort": 8080
-                  }
-                ]
-              }
-            ]
+          provider "aws" {
+            region = "ap-south-1"
           }
 
-### 4. ALB Terraform File
+Explanation:
 
-terraform/alb.tf
+* AWS region configuration
+
+### 3. variables.tf
+
+          variable "app_name" {
+            default = "springboot-ecs"
+          }
+
+          variable "container_port" {
+            default = 8080
+          }
+
+Explanation:
+
+* Reusable variables
+
+
+
+### 4. vpc.tf
+
+
+          resource "aws_vpc" "main" {
+            cidr_block = "10.0.0.0/16"
+          }
+
+          resource "aws_subnet" "subnet1" {
+            vpc_id                  = aws_vpc.main.id
+            cidr_block              = "10.0.1.0/24"
+            availability_zone       = "ap-south-1a"
+            map_public_ip_on_launch = true
+          }
+
+          resource "aws_subnet" "subnet2" {
+            vpc_id                  = aws_vpc.main.id
+            cidr_block              = "10.0.2.0/24"
+            availability_zone       = "ap-south-1b"
+            map_public_ip_on_launch = true
+          }
+
+          resource "aws_internet_gateway" "igw" {
+            vpc_id = aws_vpc.main.id
+          }
+
+          resource "aws_route_table" "rt" {
+            vpc_id = aws_vpc.main.id
+          }
+
+          resource "aws_route" "internet_access" {
+            route_table_id         = aws_route_table.rt.id
+            destination_cidr_block = "0.0.0.0/0"
+            gateway_id             = aws_internet_gateway.igw.id
+          }
+          resource "aws_route_table_association" "a1" {
+            subnet_id      = aws_subnet.subnet1.id
+            route_table_id = aws_route_table.rt.id
+          }
+
+          resource "aws_route_table_association" "a2" {
+            subnet_id      = aws_subnet.subnet2.id
+            route_table_id = aws_route_table.rt.id
+          }
+
+Explanation:
+
+Creates VPC
+Creates 2 public subnets
+Internet access enabled
+
+
+
+
 
 
  In there are two type of lunch type
