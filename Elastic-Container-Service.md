@@ -259,6 +259,49 @@ Explanation:
 * CloudWatch logging
 
 
+### 11. alb.tf
+
+          resource "aws_lb" "alb" {
+            name               = "springboot-alb"
+            internal           = false
+            load_balancer_type = "application"
+
+            security_groups = [aws_security_group.alb_sg.id]
+
+            subnets = [
+              aws_subnet.subnet1.id,
+              aws_subnet.subnet2.id
+            ]
+          }
+
+          resource "aws_lb_target_group" "tg" {
+            name        = "springboot-tg"
+            port        = 8080
+            protocol    = "HTTP"
+            target_type = "ip"
+            vpc_id      = aws_vpc.main.id
+
+            health_check {
+              path = "/actuator/health"
+            }
+          }
+
+          resource "aws_lb_listener" "listener" {
+            load_balancer_arn = aws_lb.alb.arn
+            port              = 80
+            protocol          = "HTTP"
+
+            default_action {
+              type             = "forward"
+              target_group_arn = aws_lb_target_group.tg.arn
+            }
+          }
+
+Explanation:
+
+* ALB distributes traffic
+* Health check validates app health
+
 
 
 
